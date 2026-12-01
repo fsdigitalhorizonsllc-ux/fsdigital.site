@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <title>Subscribe – Smart Cable Services</title>
+  <meta name="description"
+    content="Request a subscription to a premium Smart Cable Services TV package. Choose your desired plan and select your preferred callback time.">
+  <meta property="og:title" content="Subscribe – Smart Cable Services">
+  <meta property="og:description"
+    content="Request a subscription to a Smart Cable Services package. Easy checkout and secure process.">
+  <meta name="robots" content="index, follow">
+
+  <!-- Theme Bootstrap (prevents flash of wrong theme) -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('smartcable-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Geist+Mono:wght@400..600&family=Geist:wght@400..600&family=Instrument+Serif:ital@0;1&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/subscribe.css">
+</head>
+
+<body>
+
+  <!-- ════════ NAVBAR PLACEHOLDER (solid/capsule immediately — no .hero class) ════════ -->
+  <div id="navbar-placeholder"></div>
+
+  <main>
+
+    <!-- ════════ SPLIT EDITORIAL HERO ════════ -->
+    <section class="sub-hero section--paper" id="sub-hero">
+      <div class="container">
+        <div class="grid-12 sub-hero__grid">
+          <div class="sub-hero__content">
+            <span class="eyebrow sub-hero__eyebrow">
+              <span class="sub-hero__dot" aria-hidden="true"></span>
+              Instant Activation &amp; 24/7 Setup
+            </span>
+            <h1 class="sub-hero__title" data-reveal-lines>Start Your Smart Cable <em>Journey</em></h1>
+            <p class="sub-hero__subtitle">
+              Fill in your details below to request a new subscription or recharge your account.
+              A Smart Cable specialist will contact you promptly to activate your service.
+            </p>
+          </div>
+
+          <div class="sub-hero__trust" id="sub-trust">
+            <div class="trust-item">
+              <div class="trust-item__icon" aria-hidden="true">
+                <svg class="trust-item__svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                </svg>
+              </div>
+              <div class="trust-item__body">
+                <span class="eyebrow trust-item__label">01 / Speed</span>
+                <strong class="trust-item__title">Instant Activation</strong>
+                <span class="trust-item__desc">Same-day provisioning once confirmed by our setup team.</span>
+              </div>
+            </div>
+
+            <div class="trust-item">
+              <div class="trust-item__icon" aria-hidden="true">
+                <svg class="trust-item__svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <div class="trust-item__body">
+                <span class="eyebrow trust-item__label">02 / Support</span>
+                <strong class="trust-item__title">24/7 Setup</strong>
+                <span class="trust-item__desc">Dedicated specialists available morning, afternoon, or evening.</span>
+              </div>
+            </div>
+
+            <div class="trust-item">
+              <div class="trust-item__icon" aria-hidden="true">
+                <svg class="trust-item__svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <path d="m9 12 2 2 4-4"></path>
+                </svg>
+              </div>
+              <div class="trust-item__body">
+                <span class="eyebrow trust-item__label">03 / Privacy</span>
+                <strong class="trust-item__title">Secure Callback</strong>
+                <span class="trust-item__desc">No card details stored online — processed securely over the phone.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════ 3-STEP SUBSCRIPTION WIZARD ════════ -->
+    <section class="section sub-wizard-section" id="subscribe-section">
+      <div class="container">
+        <form class="subscribe-form" id="subscribe-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+          <!-- Web3Forms Access Key -->
+          <input type="hidden" name="access_key" value="9d32f0ab-614f-45fc-baa7-3a0603058a8d">
+
+          <!-- Redirect after submission -->
+          <input type="hidden" name="redirect" value="https://Smart Cable Services.it.com/subscribe.html?submitted=true">
+
+          <!-- Honeypot -->
+          <input type="checkbox" name="botcheck" class="u-hidden">
+
+          <!-- Header + Step Indicator -->
+          <div class="wizard__header">
+            <div class="wizard__title-row">
+              <div>
+                <h2 class="subscribe-form__title">Subscription Request Form</h2>
+                <p class="subscribe-form__subtitle">Fields marked with * are required.</p>
+              </div>
+              <span class="eyebrow wizard__counter tabular-nums" id="wizard-step-label">Step 01 / 03</span>
+            </div>
+
+            <div class="wizard__steps" role="tablist" aria-label="Subscription steps">
+              <button type="button" class="wizard__step-tab is-active" data-step-tab="1" aria-selected="true">
+                <span class="wizard__step-num">01</span>
+                <span class="wizard__step-name">Contact Information</span>
+              </button>
+              <button type="button" class="wizard__step-tab" data-step-tab="2" aria-selected="false">
+                <span class="wizard__step-num">02</span>
+                <span class="wizard__step-name">Preferences</span>
+              </button>
+              <button type="button" class="wizard__step-tab" data-step-tab="3" aria-selected="false">
+                <span class="wizard__step-num">03</span>
+                <span class="wizard__step-name">Review &amp; Submit</span>
+              </button>
+            </div>
+
+            <div class="wizard__track" aria-hidden="true">
+              <div class="wizard__progress-bar" id="wizard-progress-bar"></div>
+            </div>
+          </div>
+
+          <!-- Wizard Viewport -->
+          <div class="wizard__viewport" id="wizard-viewport">
+
+            <!-- ── Step 1: Contact Information ── -->
+            <div class="wizard__step is-active" data-step="1">
+              <div class="form-section">
+                <h3 class="form-section__title">1. Contact Information</h3>
+                <div class="form-row">
+                  <div class="form-group form-group--floating">
+                    <input type="text" class="form-input" id="sub-name" name="name" placeholder=" " required autocomplete="name">
+                    <label for="sub-name">Full Name <span class="required">*</span></label>
+                    <span class="form-line" aria-hidden="true"></span>
+                    <span class="form-error" role="alert"></span>
+                  </div>
+                  <div class="form-group form-group--floating">
+                    <input type="tel" class="form-input" id="sub-phone" name="phone" placeholder=" " required autocomplete="tel">
+                    <label for="sub-phone">Phone Number <span class="required">*</span></label>
+                    <span class="form-line" aria-hidden="true"></span>
+                    <span class="form-error" role="alert"></span>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group form-group--floating">
+                    <input type="email" class="form-input" id="sub-email" name="email" placeholder=" " required autocomplete="email">
+                    <label for="sub-email">Email Address <span class="required">*</span></label>
+                    <span class="form-line" aria-hidden="true"></span>
+                    <span class="form-error" role="alert"></span>
+                  </div>
+                  <div class="form-group form-group--floating">
+                    <input type="text" class="form-input" id="sub-id" name="subscriber_id" placeholder=" ">
+                    <label for="sub-id">Subscriber ID (Optional)</label>
+                    <span class="form-line" aria-hidden="true"></span>
+                    <span class="form-error" role="alert"></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="wizard__actions wizard__actions--end">
+                <button type="button" class="btn btn--primary btn--lg" id="wizard-next-1" data-next-step="2" data-magnetic data-cursor="Next">
+                  Continue to Preferences
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- ── Step 2: Preferences ── -->
+            <div class="wizard__step" data-step="2" hidden>
+              <div class="form-section">
+                <h3 class="form-section__title">2. Preferences</h3>
+
+                <!-- Package Selection: Hidden Real <select> + Selectable Cards -->
+                <div class="wizard-field-block" id="package-field-block">
+                  <div class="wizard-field-block__head">
+                    <label for="sub-package" class="eyebrow wizard-field-block__label">Desired Package <span class="required">*</span></label>
+                    <span class="form-error" id="package-error" role="alert"></span>
+                  </div>
+
+                  <select class="visually-hidden" id="sub-package" name="package" required tabindex="-1" aria-hidden="true">
+                    <option value="" disabled selected>Select a package...</option>
+                    <option value="Starter">Starter Pack ($14.99/mo)</option>
+                    <option value="Entertainment">Entertainment Pack ($24.99/mo)</option>
+                    <option value="Premium">Premium Pack ($39.99/mo)</option>
+                    <option value="Sports">Sports Fanatic ($34.99/mo)</option>
+                    <option value="Family">Family Pack ($49.99/mo)</option>
+                    <option value="Ultimate">Ultimate Pack ($69.99/mo)</option>
+                    <option value="Custom">Custom / Other</option>
+                  </select>
+
+                  <div class="pkg-grid" id="pkg-card-grid" role="radiogroup" aria-label="Desired Package">
+                    <button type="button" class="pkg-card" data-package-card="Starter" role="radio" aria-checked="false" data-cursor="Select">
+                      <span class="pkg-card__top">
+                        <span class="pkg-card__name">Starter Pack</span>
+                        <span class="pkg-card__check" aria-hidden="true">
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>
+                        </span>
+                      </span>
+                      <span class="pkg-card__price tabular-nums">$14.99/mo</span>
+                    </button>
+
+                    <button type="button" class="pkg-card" data-package-card="Entertainment" role="radio" aria-checked="false" data-cursor="Select">
+                      <span class="pkg-card__top">
+                        <span class="pkg-card__name">Entertainment Pack</span>
+                        <span class="pkg-card__check" aria-hidden="true">
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>
+                        </span>
+                      </span>
+                      <span class="pkg-card__price tabular-nums">$24.99/mo</span>
+                    </button>
+
+                    <button type="button" class="pkg-card" data-package-card="Premium" role="radio" aria-checked="false" data-cursor="Select">
+                      <span class="pkg-card__top">
+                        <span class="pkg-card__name">Premium Pack</span>
+                        <span class="pkg-card__check" aria-hidden="true">
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>
+                        </span>
+                      </span>
+                      <span class="pkg-card__price tabular-nums">$39.99/mo</span>
+                    </button>
+
+                    <button type="button" class="pkg-card" data-package-card="Sports" role="radio" aria-checked="false" data-cursor="Select">
+                      <span class="pkg-card__top">
+                        <span class="pkg-card__name">Sports Fanatic</span>
+                        <span class="pkg-card__check" aria-hidden="true">
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>
+                        </span>
+                      </span>
+                      <span class="pkg-card__price tabular-nums">$34.99/mo</span>
+                    </button>
+
+                    <button type="button" class="pkg-card" data-package-card="Family" role="radio" aria-checked="false" data-cursor="Select">
+                      <span class="pkg-card__top">
+                        <span class="pkg-card__name">Family Pack</span>
+                        <span class="pkg-card__check" aria-hidden="true">
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>
+                        </span>
+                      </span>
+                      <span class="pkg-card__price tabular-nums">$49.99/mo</span>
+                    </button>
+
+                    <button type="button" class="pkg-card" data-package-card="Ultimate" role="radio" aria-checked="false" data-cursor="Select">
+                      <span class="pkg-card__top">
+                        <span class="pkg-card__name">Ultimate Pack</span>
+                        <span class="pkg-card__check" aria-hidden="true">
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>
+                        </span>
+                      </span>
+                      <span class="pkg-card__price tabular-nums">$69.99/mo</span>
+                    </button>
+
+                    <button type="button" class="pkg-card pkg-card--custom" data-package-card="Custom" role="radio" aria-checked="false" data-cursor="Select">
+                      <span class="pkg-card__top">
+                        <span class="pkg-card__name">Custom / Other</span>
+                        <span class="pkg-card__check" aria-hidden="true">
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>
+                        </span>
+                      </span>
+                      <span class="pkg-card__price tabular-nums">Tailored Quote</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Best Time to Call: Hidden Real <select> + Segmented Control -->
+                <div class="wizard-field-block" id="time-field-block">
+                  <div class="wizard-field-block__head">
+                    <label for="sub-time" class="eyebrow wizard-field-block__label">Best Time to Call <span class="required">*</span></label>
+                    <span class="form-error" id="time-error" role="alert"></span>
+                  </div>
+
+                  <select class="visually-hidden" id="sub-time" name="best_time_to_call" required tabindex="-1" aria-hidden="true">
+                    <option value="" disabled selected>Select callback time...</option>
+                    <option value="Morning">Morning</option>
+                    <option value="Afternoon">Afternoon</option>
+                    <option value="Evening">Evening</option>
+                  </select>
+
+                  <div class="segmented" id="time-segmented" role="radiogroup" aria-label="Best Time to Call">
+                    <button type="button" class="segmented__btn" data-time-option="Morning" role="radio" aria-checked="false">Morning</button>
+                    <button type="button" class="segmented__btn" data-time-option="Afternoon" role="radio" aria-checked="false">Afternoon</button>
+                    <button type="button" class="segmented__btn" data-time-option="Evening" role="radio" aria-checked="false">Evening</button>
+                  </div>
+                </div>
+
+                <div class="form-group form-group--floating form-group--textarea">
+                  <textarea class="form-input form-textarea" id="sub-notes" name="notes" placeholder=" "></textarea>
+                  <label for="sub-notes">Additional Notes (Optional)</label>
+                  <span class="form-line" aria-hidden="true"></span>
+                  <span class="form-error" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="wizard__actions">
+                <button type="button" class="btn btn--ghost btn--lg" id="wizard-back-2" data-prev-step="1" data-magnetic>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>
+                  Back
+                </button>
+                <button type="button" class="btn btn--primary btn--lg" id="wizard-next-2" data-next-step="3" data-magnetic data-cursor="Review">
+                  Review Request
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- ── Step 3: Review & Submit ── -->
+            <div class="wizard__step" data-step="3" hidden>
+              <div class="form-section">
+                <h3 class="form-section__title">3. Review &amp; Submit</h3>
+
+                <div class="review-card">
+                  <div class="review-group">
+                    <div class="review-group__head">
+                      <span class="eyebrow">Contact Information</span>
+                      <button type="button" class="review-edit link-editorial" data-jump-step="1">Edit</button>
+                    </div>
+                    <dl class="review-dl">
+                      <div class="review-dl__row">
+                        <dt>Full Name</dt>
+                        <dd id="review-name">—</dd>
+                      </div>
+                      <div class="review-dl__row">
+                        <dt>Phone Number</dt>
+                        <dd id="review-phone" class="tabular-nums">—</dd>
+                      </div>
+                      <div class="review-dl__row">
+                        <dt>Email Address</dt>
+                        <dd id="review-email">—</dd>
+                      </div>
+                      <div class="review-dl__row">
+                        <dt>Subscriber ID</dt>
+                        <dd id="review-id" class="tabular-nums">Not provided</dd>
+                      </div>
+                    </dl>
+                  </div>
+
+                  <div class="review-group">
+                    <div class="review-group__head">
+                      <span class="eyebrow">Preferences</span>
+                      <button type="button" class="review-edit link-editorial" data-jump-step="2">Edit</button>
+                    </div>
+                    <dl class="review-dl">
+                      <div class="review-dl__row">
+                        <dt>Desired Package</dt>
+                        <dd id="review-package">—</dd>
+                      </div>
+                      <div class="review-dl__row">
+                        <dt>Best Time to Call</dt>
+                        <dd id="review-time">—</dd>
+                      </div>
+                      <div class="review-dl__row">
+                        <dt>Additional Notes</dt>
+                        <dd id="review-notes">None</dd>
+                      </div>
+                    </dl>
+                  </div>
+                </div>
+
+                <!-- Security Disclaimer -->
+                <p class="form-disclaimer">
+                  For your security, a Smart Cable Services representative will contact you at your preferred time to securely process
+                  your payment details and activate your subscription.
+                </p>
+              </div>
+
+              <div class="wizard__actions">
+                <button type="button" class="btn btn--ghost btn--lg" id="wizard-back-3" data-prev-step="2" data-magnetic>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>
+                  Back
+                </button>
+                <button type="submit" class="btn btn--primary btn--lg btn--submit" id="subscribe-submit" data-magnetic data-cursor="Submit">
+                  <svg class="btn__icon-lock" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg>
+                  <svg class="btn__spinner" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-6.219-8.56"></path></svg>
+                  <svg class="btn__check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                  <span class="btn__label">
+                    <span class="btn__text">Request Subscription</span>
+                    <span class="btn__text btn__text--clone" aria-hidden="true">Request Subscription</span>
+                  </span>
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ════════ FOOTER PLACEHOLDER ════════ -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Scripts -->
+  <script src="js/components.js"></script>
+  <script src="js/main.js" defer></script>
+
+  <!-- Pinned Motion Libraries (Lenis + GSAP 3.13) -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.1/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js" defer></script>
+  <script type="module">
+    import { init } from './js/motion.js';
+    init();
+  </script>
+
+  <!-- ── Interactive Wizard, URL Param Auto-Fill & Submission Logic ── -->
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+
+      var form = document.getElementById('subscribe-form');
+      var packageSelect = document.getElementById('sub-package');
+      var timeSelect = document.getElementById('sub-time');
+      var pkgCards = Array.from(document.querySelectorAll('[data-package-card]'));
+      var timeBtns = Array.from(document.querySelectorAll('[data-time-option]'));
+      var stepPanels = Array.from(document.querySelectorAll('.wizard__step'));
+      var stepTabs = Array.from(document.querySelectorAll('[data-step-tab]'));
+      var progressBar = document.getElementById('wizard-progress-bar');
+      var stepLabel = document.getElementById('wizard-step-label');
+
+      var currentStep = 1;
+
+      function syncPackageCardsFromSelect() {
+        if (!packageSelect) return;
+        var val = packageSelect.value;
+        pkgCards.forEach(function (card) {
+          var selected = card.getAttribute('data-package-card') === val;
+          card.classList.toggle('is-selected', selected);
+          card.setAttribute('aria-checked', String(selected));
+        });
+        var pkgErr = document.getElementById('package-error');
+        var pkgBlock = document.getElementById('package-field-block');
+        if (val && pkgErr) pkgErr.textContent = '';
+        if (val && pkgBlock) pkgBlock.classList.remove('is-invalid');
+      }
+
+      function syncTimeButtonsFromSelect() {
+        if (!timeSelect) return;
+        var val = timeSelect.value;
+        timeBtns.forEach(function (btn) {
+          var selected = btn.getAttribute('data-time-option') === val;
+          btn.classList.toggle('is-selected', selected);
+          btn.setAttribute('aria-checked', String(selected));
+        });
+        var timeErr = document.getElementById('time-error');
+        var timeBlock = document.getElementById('time-field-block');
+        if (val && timeErr) timeErr.textContent = '';
+        if (val && timeBlock) timeBlock.classList.remove('is-invalid');
+      }
+
+      /* ── URL Parameter Auto-Fill (Spec §5) ── */
+      var pkg = params.get('package');
+      if (pkg && packageSelect) {
+        var pkgLower = pkg.toLowerCase();
+        for (var i = 0; i < packageSelect.options.length; i++) {
+          var optVal = packageSelect.options[i].value.toLowerCase();
+          var optText = packageSelect.options[i].text.toLowerCase();
+          if (optVal === pkgLower || optText.indexOf(pkgLower) !== -1) {
+            packageSelect.selectedIndex = i;
+            break;
+          }
+        }
+        syncPackageCardsFromSelect();
+      }
+
+      var phoneParam = params.get('phone');
+      var subIdParam = params.get('subscriber_id');
+      var rechargeVal = params.get('recharge_val');
+
+      if (phoneParam) {
+        var phoneEl = document.getElementById('sub-phone');
+        if (phoneEl) phoneEl.value = decodeURIComponent(phoneParam);
+      }
+      if (subIdParam) {
+        var idEl = document.getElementById('sub-id');
+        if (idEl) idEl.value = decodeURIComponent(subIdParam);
+      }
+      if (rechargeVal && !phoneParam && !subIdParam) {
+        rechargeVal = decodeURIComponent(rechargeVal).trim();
+        var isPhone = false;
+        if (/[\+\-\(\)\s]/.test(rechargeVal)) {
+          isPhone = true;
+        } else if (/^\d+$/.test(rechargeVal)) {
+          if (rechargeVal.length === 10 && /^[2-9]/.test(rechargeVal)) {
+            isPhone = true;
+          } else if (rechargeVal.length < 8) {
+            isPhone = true;
+          } else {
+            isPhone = false;
+          }
+        } else {
+          isPhone = false;
+        }
+
+        if (isPhone) {
+          var phoneTarget = document.getElementById('sub-phone');
+          if (phoneTarget) phoneTarget.value = rechargeVal;
+        } else {
+          var idTarget = document.getElementById('sub-id');
+          if (idTarget) idTarget.value = rechargeVal;
+        }
+      }
+
+      /* ── Two-Way Sync: Package Cards <-> #sub-package, Segmented <-> #sub-time ── */
+      pkgCards.forEach(function (card) {
+        card.addEventListener('click', function () {
+          if (!packageSelect) return;
+          packageSelect.value = card.getAttribute('data-package-card');
+          packageSelect.dispatchEvent(new Event('change', { bubbles: true }));
+          syncPackageCardsFromSelect();
+        });
+      });
+
+      if (packageSelect) {
+        packageSelect.addEventListener('change', syncPackageCardsFromSelect);
+      }
+
+      timeBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          if (!timeSelect) return;
+          timeSelect.value = btn.getAttribute('data-time-option');
+          timeSelect.dispatchEvent(new Event('change', { bubbles: true }));
+          syncTimeButtonsFromSelect();
+        });
+      });
+
+      if (timeSelect) {
+        timeSelect.addEventListener('change', syncTimeButtonsFromSelect);
+      }
+
+      /* ── Step Validation ── */
+      function validateInputField(input) {
+        var group = input.closest('.form-group');
+        var err = group ? group.querySelector('.form-error') : null;
+        var val = input.value.trim();
+        var msg = '';
+
+        if (input.hasAttribute('required') && !val) {
+          msg = 'This field is required.';
+        } else if (input.type === 'email' && val && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) {
+          msg = 'Please enter a valid email address.';
+        }
+
+        if (group) {
+          if (msg) {
+            group.classList.remove('is-invalid');
+            void group.offsetWidth;
+            group.classList.add('is-invalid');
+          } else {
+            group.classList.remove('is-invalid');
+          }
+        }
+        if (err) err.textContent = msg;
+        return !msg;
+      }
+
+      function validateStep(stepNum) {
+        if (stepNum === 1) {
+          var s1Inputs = [
+            document.getElementById('sub-name'),
+            document.getElementById('sub-phone'),
+            document.getElementById('sub-email')
+          ].filter(Boolean);
+          var firstBad = null;
+          s1Inputs.forEach(function (inp) {
+            if (!validateInputField(inp) && !firstBad) firstBad = inp;
+          });
+          if (firstBad) {
+            firstBad.focus();
+            return false;
+          }
+          return true;
+        }
+
+        if (stepNum === 2) {
+          var valid = true;
+          var pkgErr = document.getElementById('package-error');
+          var pkgBlock = document.getElementById('package-field-block');
+          if (!packageSelect || !packageSelect.value) {
+            valid = false;
+            if (pkgErr) pkgErr.textContent = 'Please select a package.';
+            if (pkgBlock) {
+              pkgBlock.classList.remove('is-invalid');
+              void pkgBlock.offsetWidth;
+              pkgBlock.classList.add('is-invalid');
+            }
+          }
+
+          var timeErr = document.getElementById('time-error');
+          var timeBlock = document.getElementById('time-field-block');
+          if (!timeSelect || !timeSelect.value) {
+            valid = false;
+            if (timeErr) timeErr.textContent = 'Please choose a preferred callback time.';
+            if (timeBlock) {
+              timeBlock.classList.remove('is-invalid');
+              void timeBlock.offsetWidth;
+              timeBlock.classList.add('is-invalid');
+            }
+          }
+          return valid;
+        }
+
+        return true;
+      }
+
+      /* Bind blur/input validation on text fields */
+      document.querySelectorAll('#subscribe-form .form-input').forEach(function (field) {
+        field.addEventListener('blur', function () {
+          validateInputField(field);
+        });
+        field.addEventListener('input', function () {
+          var group = field.closest('.form-group');
+          if (group && group.classList.contains('is-invalid')) {
+            validateInputField(field);
+          }
+        });
+      });
+
+      function populateReview() {
+        var setVal = function (id, value, fallback) {
+          var el = document.getElementById(id);
+          if (el) el.textContent = value && value.trim() ? value.trim() : fallback;
+        };
+
+        setVal('review-name', (document.getElementById('sub-name') || {}).value, '—');
+        setVal('review-phone', (document.getElementById('sub-phone') || {}).value, '—');
+        setVal('review-email', (document.getElementById('sub-email') || {}).value, '—');
+        setVal('review-id', (document.getElementById('sub-id') || {}).value, 'Not provided');
+
+        var pkgText = '—';
+        if (packageSelect && packageSelect.selectedIndex > 0) {
+          pkgText = packageSelect.options[packageSelect.selectedIndex].text;
+        }
+        setVal('review-package', pkgText, '—');
+        setVal('review-time', timeSelect ? timeSelect.value : '', '—');
+        setVal('review-notes', (document.getElementById('sub-notes') || {}).value, 'None');
+      }
+
+      function goToStep(nextStep) {
+        if (nextStep === currentStep || nextStep < 1 || nextStep > 3) return;
+        var direction = nextStep > currentStep ? 1 : -1;
+        var prevPanel = stepPanels.find(function (p) { return Number(p.dataset.step) === currentStep; });
+        var nextPanel = stepPanels.find(function (p) { return Number(p.dataset.step) === nextStep; });
+        if (!nextPanel) return;
+
+        if (nextStep === 3) populateReview();
+
+        currentStep = nextStep;
+        if (stepLabel) stepLabel.textContent = 'Step 0' + currentStep + ' / 03';
+        if (progressBar) progressBar.style.transform = 'scaleX(' + (currentStep / 3).toFixed(4) + ')';
+
+        stepTabs.forEach(function (tab) {
+          var n = Number(tab.getAttribute('data-step-tab'));
+          tab.classList.toggle('is-active', n === currentStep);
+          tab.classList.toggle('is-complete', n < currentStep);
+          tab.setAttribute('aria-selected', String(n === currentStep));
+        });
+
+        if (prevPanel) {
+          prevPanel.classList.remove('is-active');
+          prevPanel.hidden = true;
+        }
+
+        nextPanel.hidden = false;
+        nextPanel.classList.remove('slide-from-right', 'slide-from-left');
+        void nextPanel.offsetWidth;
+        nextPanel.classList.add(direction > 0 ? 'slide-from-right' : 'slide-from-left', 'is-active');
+      }
+
+      document.addEventListener('click', function (e) {
+        var nextBtn = e.target.closest('[data-next-step]');
+        if (nextBtn) {
+          var targetStep = Number(nextBtn.getAttribute('data-next-step'));
+          if (validateStep(currentStep)) goToStep(targetStep);
+          return;
+        }
+
+        var prevBtn = e.target.closest('[data-prev-step]');
+        if (prevBtn) {
+          goToStep(Number(prevBtn.getAttribute('data-prev-step')));
+          return;
+        }
+
+        var jumpBtn = e.target.closest('[data-jump-step]');
+        if (jumpBtn) {
+          goToStep(Number(jumpBtn.getAttribute('data-jump-step')));
+          return;
+        }
+
+        var tabBtn = e.target.closest('[data-step-tab]');
+        if (tabBtn) {
+          var desired = Number(tabBtn.getAttribute('data-step-tab'));
+          if (desired < currentStep) {
+            goToStep(desired);
+          } else if (desired === currentStep + 1 && validateStep(currentStep)) {
+            goToStep(desired);
+          } else if (desired === 3 && currentStep === 1 && validateStep(1) && validateStep(2)) {
+            goToStep(3);
+          }
+        }
+      });
+
+      /* ── Submit Loading -> Success State ── */
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          if (!validateStep(1)) {
+            e.preventDefault();
+            goToStep(1);
+            return;
+          }
+          if (!validateStep(2)) {
+            e.preventDefault();
+            goToStep(2);
+            return;
+          }
+
+          var submitBtn = document.getElementById('subscribe-submit');
+          if (submitBtn && !submitBtn.dataset.submitting) {
+            e.preventDefault();
+            submitBtn.dataset.submitting = 'true';
+            submitBtn.classList.add('is-loading');
+            submitBtn.querySelectorAll('.btn__text').forEach(function (t) {
+              t.textContent = 'Submitting...';
+            });
+
+            setTimeout(function () {
+              submitBtn.classList.remove('is-loading');
+              submitBtn.classList.add('is-sent');
+              submitBtn.querySelectorAll('.btn__text').forEach(function (t) {
+                t.textContent = 'Confirmed!';
+              });
+              setTimeout(function () {
+                form.submit();
+              }, 260);
+            }, 380);
+          }
+        });
+      }
+
+      /* ── Submission Success Toast & URL Cleanup (Spec §5) ── */
+      if (params.get('submitted') === 'true') {
+        var toast = document.createElement('div');
+        toast.className = 'success-toast';
+        toast.setAttribute('role', 'alert');
+        toast.innerHTML =
+          '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>' +
+          '<span>Thank you! Your subscription request has been received. A representative will contact you shortly to complete activation.</span>' +
+          '<button class="success-toast__close" aria-label="Close">&times;</button>';
+        document.body.appendChild(toast);
+
+        toast.querySelector('.success-toast__close').addEventListener('click', function () {
+          toast.remove();
+          var cleanUrl = window.location.pathname;
+          window.history.replaceState({}, document.title, cleanUrl);
+        });
+
+        setTimeout(function () {
+          if (toast.parentNode) {
+            toast.style.animation = 'fadeIn 0.3s ease reverse forwards';
+            setTimeout(function () { toast.remove(); }, 300);
+          }
+        }, 8000);
+      }
+    })();
+  </script>
+</body>
+
+</html>

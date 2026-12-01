@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <title>Packages &amp; Plans – Smart Cable Services</title>
+  <meta name="description"
+    content="Explore Smart Cable Services's flexible TV packages. Compare Starter, Premium, and Ultimate plans with HD channels, OTT apps, and more.">
+  <meta property="og:title" content="Packages & Plans – Smart Cable Services">
+  <meta property="og:description"
+    content="Explore Smart Cable Services's flexible TV packages. Compare plans and find the perfect pack for your family.">
+  <meta name="robots" content="index, follow">
+  <!-- Theme Bootstrap (prevents flash of wrong theme) -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('smartcable-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Geist+Mono:wght@400..600&family=Geist:wght@400..600&family=Instrument+Serif:ital@0;1&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/packages.css">
+</head>
+
+<body>
+
+  <div id="navbar-placeholder"></div>
+
+  <main>
+
+    <!-- ════════ PAGE HERO ════════ -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="page-hero__tag">Our Plans</span>
+        <h1 class="page-hero__title" data-reveal-lines>Choose the <span>Perfect Pack</span></h1>
+        <p class="page-hero__subtitle">Flexible plans from $14.99/month. HD channels, OTT apps, smart features — all in
+          one box.</p>
+      </div>
+    </section>
+
+    <!-- ════════ FILTER + PACKS ════════ -->
+    <section class="section" id="packs-section">
+      <div class="container">
+
+        <!-- Filter Tabs -->
+        <div class="filter-bar animate-on-scroll" data-filter-group="packs-grid">
+          <button class="filter-tab filter-tab--active" data-filter="all" id="filter-all">All Plans</button>
+          <button class="filter-tab" data-filter="basic" id="filter-basic">Basic</button>
+          <button class="filter-tab" data-filter="entertainment" id="filter-entertainment">Entertainment</button>
+          <button class="filter-tab" data-filter="sports" id="filter-sports">Sports</button>
+          <button class="filter-tab" data-filter="premium" id="filter-premium">Premium</button>
+          <button class="filter-tab" data-filter="family" id="filter-family">Family</button>
+        </div>
+
+        <!-- Packs Grid -->
+        <div class="packs__grid" id="packs-grid">
+
+          <!-- Starter Pack -->
+          <div class="pack-card animate-on-scroll" data-category="basic" id="pkg-starter">
+            <div class="pack-card__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="pack-card__icon-svg">
+                <rect x="2" y="7" width="20" height="15" rx="2" ry="2"></rect>
+                <polyline points="17 2 12 7 7 2"></polyline>
+              </svg>
+            </div>
+            <h3 class="pack-card__name">Starter Pack</h3>
+            <p class="pack-card__channels">120+ Channels · 30 HD</p>
+            <div class="pack-card__price">$99.99 <span>/month</span></div>
+            <p class="pack-card__duration">30 days validity</p>
+            <div class="pack-card__features">
+              <div class="pack-card__feature"><span class="pack-card__feature-icon"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></span><span>Free-to-Air + Popular Channels</span></div>
+              <div class="pack-card__feature"><span class="pack-card__feature-icon"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></span><span>7-Day Catch-Up TV</span></div>
+              <div class="pack-card__feature"><span class="pack-card__feature-icon"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></span><span>HD Set Top Box Included</span></div>
+              <div class="pack-card__feature"><span class="pack-card__feature-icon"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></span><span>24/7 Customer Support</span></div>
+            </div>
+            <a href="subscribe.html?package=Starter" class="btn btn--outline" id="pkg-starter-cta">Select Plan</a>
+          </div>
+
+          <!-- Entertainment Pack -->
+          <div class="pack-card animate-on-scroll" data-category="entertainment" id="pkg-entertainment">
+            <div class="pack-card__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="pack-card__icon-svg">
+                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+              </svg>
+            </div>
+            <h3 class="pack-card__name">Entertainment Pack</h3>
+            <p class="pack-card__channels">200+ Channels · 60 HD</p>
+            <div class="pack-card__price">$149.99 <span>/month</span></div>
+            <p class="pack-card__duration">30 days validity</p>
+            <div class="pack-card__features">
+              <div class="pack-card__feature"><span class="pack-card__feature-icon"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></span><span>Starter + Movies &amp; Music</span></div>
+              <div class="pack-card__feature"><span class="pack-card__feature-icon"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></span><span>Hulu &amp; Peacock Included</span></div>
+              <div class="pack-card__feature"><span class="pack-card__feature-icon"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></span><span>Smart Guide &amp; Recommendations</span></div>
+              <div class="pack-card__feature"><span class="pack-card__feature-icon"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></span><span>Parental Controls</span></div>
+            </div>
+            <a href="subscribe.html?package=Entertainment" class="btn btn--outline" id="pkg-entertainment-cta">Select
+              Plan</a>
+          </div>
+
+          <!-- Premium Pack (Featured) -->
+          <div class="pack-card pack-card--featured animate-on-scroll" data-category="premium" id="pkg-premium">
+            <span class="badge badge--popular pack-card__badge">Most Popular</span>
+            <div class="pack-card__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="pack-card__icon-svg">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polygon
+                  points="12 8 13.09 10.83 16 11.24 13.82 13.04 14.5 16 12 14.37 9.5 16 10.18 13.04 8 11.24 10.91 10.83 12 8">
+                </polygon>
+              </svg>
+            </div>
+            <h3 class="pack-card__name">Premium Pack</h3>
+            <p class="pack-card__channels">300+ Channels · 80 HD</p>
+            <div class="pack-card__price">$199.99 <span>/month</span></div>
+            <p class="pack-card__duration">30 days validity</p>
+            <div class="pack-card__features">
+              <div class="pack-card__feature"><span class="pack-card__feature-icon"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></span><span>All Entertainment + Premium</span></div>
+              <div class="pack-card__feature"><span class="pack-card__feature-icon"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></span><span>Netflix, Prime, Disney+</span></div>
+              <div class="pack-card__feature"><span class="pack-card__feature-icon"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></span><span>4K Smart Set Top Box</span></div>
+              <div class="pack-card__feature"><span class="pack-card__feature-icon"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></span><span>Voice Remote &amp; Smart Guide</span></div>
+              <div class="pack-card__feature"><span class="pack-card__feature-icon"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></span><span>Free Installation</span></div>
+            </div>
+            <a href="subscribe.html?package=Premium" class="btn btn--primary" id="pkg-premium-cta">Select Plan</a>
+          </div>
+
+          <!-- Sports Pack -->
+          <div class="pack-card animate-on-scroll" data-category="sports" id="pkg-sports">
+            <span class="badge badge--new pack-card__badge">New</span>
+            <div class="pack-card__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="pack-card__icon-svg">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M6 12A6 6 0 0 1 18 12"></path>
+                <path d="M12 6A6 6 0 0 1 12 18"></path>
+              </svg>
+            </div>
+            <h3 class="pack-card__name">Sports Fanatic</h3>
+            <p class="pack-card__channels">180+ Channels · 50 HD</p>
+            <div class="pack-card__price">$249.99 <span>/month</span></div>
+            <p class="pack-card__duration">30 days validity</p>
+            <div class="pack-card__features">
+              <div class="pack-card__feature"><span class="pack-card__feature-icon"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></span><span>All Star Sports &amp; ESPN</span></div>
+              <div class="pack-card__feature"><span class="pack-card__feature-icon"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></span><span>ESPN+ Included</span></div>
+              <div class="pack-card__feature"><span class="pack-card__feature-icon"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></span><span>Multi-View Mode</span></div>
+              <div class="pack-card__feature"><span class="pack-card__feature-icon"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></span><span>Match Highlights On Demand</span></div>
+            </div>
+            <a href="subscribe.html?package=Sports" class="btn btn--outline" id="pkg-sports-cta">Select Plan</a>
+          </div>
+
+          <!-- Family Pack -->
+          <div class="pack-card animate-on-scroll" data-category="family" id="pkg-family">
+            <div class="pack-card__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="pack-card__icon-svg">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3 class="pack-card__name">Family Pack</h3>
+            <p class="pack-card__channels">350+ Channels · 100 HD</p>
+            <div class="pack-card__price">$299.99 <span>/month</span></div>
+            <p class="pack-card__duration">30 days validity</p>
+            <div class="pack-card__features">
+              <div class="pack-card__feature"><span class="pack-card__feature-icon"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></span><span>Entertainment + Sports + Kids</span></div>
+              <div class="pack-card__feature"><span class="pack-card__feature-icon"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></span><span>All OTT Apps Bundle</span></div>
+              <div class="pack-card__feature"><span class="pack-card__feature-icon"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></span><span>Multi-Room (2 TVs)</span></div>
+              <div class="pack-card__feature"><span class="pack-card__feature-icon"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></span><span>Parental Controls</span></div>
+            </div>
+            <a href="subscribe.html?package=Family" class="btn btn--outline" id="pkg-family-cta">Select Plan</a>
+          </div>
+
+          <!-- Ultimate Pack -->
+          <div class="pack-card animate-on-scroll" data-category="premium" id="pkg-ultimate">
+            <span class="badge badge--hd pack-card__badge">4K UHD</span>
+            <div class="pack-card__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="pack-card__icon-svg">
+                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                <path d="M4 22h16"></path>
+                <path d="M10 14.66V17c0 .55-.45 1-1 1H4v2h16v-2h-5c-.55 0-1-.45-1-1v-2.34"></path>
+                <path d="M12 2a6 6 0 0 1 6 6v7H6V8a6 6 0 0 1 6-6z"></path>
+              </svg>
+            </div>
+            <h3 class="pack-card__name">Ultimate Pack</h3>
+            <p class="pack-card__channels">500+ Channels · 150 HD</p>
+            <div class="pack-card__price">$349.99 <span>/month</span></div>
+            <p class="pack-card__duration">30 days validity</p>
+            <div class="pack-card__features">
+              <div class="pack-card__feature"><span class="pack-card__feature-icon"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></span><span>Every Channel Available</span></div>
+              <div class="pack-card__feature"><span class="pack-card__feature-icon"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></span><span>All OTT Apps Included</span></div>
+              <div class="pack-card__feature"><span class="pack-card__feature-icon"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></span><span>4K Dolby Atmos Set Top Box</span></div>
+              <div class="pack-card__feature"><span class="pack-card__feature-icon"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></span><span>Multi-Room (Up to 3 TVs)</span></div>
+              <div class="pack-card__feature"><span class="pack-card__feature-icon"><svg width="14" height="14"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg></span><span>Priority Support &amp; Free Upgrades</span></div>
+            </div>
+            <a href="subscribe.html?package=Ultimate" class="btn btn--dark" id="pkg-ultimate-cta">Select Plan</a>
+          </div>
+
+        </div>
+
+        <!-- Compare All Plans Button -->
+        <div class="packs__compare-btn-wrap">
+          <button class="btn btn--outline btn--lg" id="toggle-comparison">Compare All Plans</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════ COMPARISON TABLE ════════ -->
+    <section class="section comparison-section" id="comparison-section">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">Side by Side</span>
+          <h2 class="section__title" data-reveal-lines>Plan Comparison</h2>
+        </div>
+
+        <div class="comparison-wrap">
+          <table class="comparison-table" id="comparison-table">
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>Starter</th>
+                <th>Entertainment</th>
+                <th class="highlight-col">Premium <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"
+                    stroke="none">
+                    <polygon
+                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                    </polygon>
+                  </svg></th>
+                <th>Sports</th>
+                <th>Family</th>
+                <th>Ultimate</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Monthly Price</td>
+                <td>$14.99</td>
+                <td>$24.99</td>
+                <td class="highlight-col">$39.99</td>
+                <td>$34.99</td>
+                <td>$49.99</td>
+                <td>$69.99</td>
+              </tr>
+              <tr>
+                <td>Total Channels</td>
+                <td>120+</td>
+                <td>200+</td>
+                <td class="highlight-col">300+</td>
+                <td>180+</td>
+                <td>350+</td>
+                <td>500+</td>
+              </tr>
+              <tr>
+                <td>HD Channels</td>
+                <td>30</td>
+                <td>60</td>
+                <td class="highlight-col">80</td>
+                <td>50</td>
+                <td>100</td>
+                <td>150</td>
+              </tr>
+              <tr>
+                <td>4K Content</td>
+                <td><span class="cross"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg></span></td>
+                <td><span class="cross"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg></span></td>
+                <td class="highlight-col"><span class="check"><svg width="14" height="14" viewBox="0 0 24 24"
+                      fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg></span></td>
+                <td><span class="cross"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg></span></td>
+                <td class="highlight-col"><span class="check"><svg width="14" height="14" viewBox="0 0 24 24"
+                      fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg></span></td>
+                <td><span class="check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg></span></td>
+              </tr>
+              <tr>
+                <td>Netflix / Prime</td>
+                <td><span class="cross"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg></span></td>
+                <td><span class="cross"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg></span></td>
+                <td class="highlight-col"><span class="check"><svg width="14" height="14" viewBox="0 0 24 24"
+                      fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg></span></td>
+                <td><span class="cross"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg></span></td>
+                <td class="highlight-col"><span class="check"><svg width="14" height="14" viewBox="0 0 24 24"
+                      fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg></span></td>
+                <td><span class="check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg></span></td>
+              </tr>
+              <tr>
+                <td>Disney+ &amp; Hulu</td>
+                <td><span class="cross"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg></span></td>
+                <td><span class="cross"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg></span></td>
+                <td class="highlight-col"><span class="check"><svg width="14" height="14" viewBox="0 0 24 24"
+                      fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg></span></td>
+                <td><span class="check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg></span></td>
+                <td class="highlight-col"><span class="check"><svg width="14" height="14" viewBox="0 0 24 24"
+                      fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg></span></td>
+                <td><span class="check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg></span></td>
+              </tr>
+              <tr>
+                <td>Voice Remote</td>
+                <td><span class="cross"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg></span></td>
+                <td><span class="cross"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg></span></td>
+                <td class="highlight-col"><span class="check"><svg width="14" height="14" viewBox="0 0 24 24"
+                      fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg></span></td>
+                <td><span class="cross"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg></span></td>
+                <td class="highlight-col"><span class="check"><svg width="14" height="14" viewBox="0 0 24 24"
+                      fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg></span></td>
+                <td><span class="check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg></span></td>
+              </tr>
+              <tr>
+                <td>Multi-Room</td>
+                <td><span class="cross"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg></span></td>
+                <td><span class="cross"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg></span></td>
+                <td class="highlight-col"><span class="cross"><svg width="14" height="14" viewBox="0 0 24 24"
+                      fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg></span></td>
+                <td><span class="cross"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg></span></td>
+                <td>2 TVs</td>
+                <td>3 TVs</td>
+              </tr>
+              <tr>
+                <td>Catch-Up TV</td>
+                <td>7 Days</td>
+                <td>15 Days</td>
+                <td class="highlight-col">30 Days</td>
+                <td>15 Days</td>
+                <td>30 Days</td>
+                <td>30 Days</td>
+              </tr>
+              <tr>
+                <td>Free Installation</td>
+                <td><span class="cross"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg></span></td>
+                <td><span class="cross"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg></span></td>
+                <td class="highlight-col"><span class="check"><svg width="14" height="14" viewBox="0 0 24 24"
+                      fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg></span></td>
+                <td><span class="cross"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg></span></td>
+                <td class="highlight-col"><span class="check"><svg width="14" height="14" viewBox="0 0 24 24"
+                      fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg></span></td>
+                <td><span class="check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg></span></td>
+              </tr>
+              <tr>
+                <td>Priority Support</td>
+                <td><span class="cross"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg></span></td>
+                <td><span class="cross"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg></span></td>
+                <td class="highlight-col"><span class="cross"><svg width="14" height="14" viewBox="0 0 24 24"
+                      fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg></span></td>
+                <td><span class="cross"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg></span></td>
+                <td><span class="cross"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg></span></td>
+                <td><span class="check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg></span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════ CTA ════════ -->
+    <section class="cta-banner">
+      <div class="container">
+        <h2 class="cta-banner__title" data-reveal-lines>Can't Decide? We'll Help!</h2>
+        <p class="cta-banner__desc animate-on-scroll">Call us at <a href="tel:+19156665029">+1 (915) 666-5029</a> or
+          chat with our experts to find the best plan for your household.</p>
+        <div class="cta-banner__actions animate-on-scroll">
+          <a href="support.html" class="btn btn--dark btn--lg" id="pkg-cta-support">Talk to an Expert</a>
+          <a href="offers.html" class="btn btn--secondary btn--lg" id="pkg-cta-offers">View Offers</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="js/components.js"></script>
+  <script src="js/main.js" defer></script>
+
+  <!-- Pinned Motion Libraries (Lenis + GSAP 3.13) -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.1/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js" defer></script>
+  <script type="module">
+    import { init } from './js/motion.js';
+    init();
+  </script>
+</body>
+
+</html>

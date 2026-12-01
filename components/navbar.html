@@ -1,0 +1,143 @@
+<!-- Top Scroll Progress Line -->
+<div class="navbar__progress" id="navbar-progress" aria-hidden="true"></div>
+
+<nav class="navbar navbar--transparent" id="main-navbar" aria-label="Main Navigation">
+  <div class="navbar__inner">
+    <!-- Logo -->
+    <a href="#hero" class="navbar__logo" id="navbar-logo" data-cursor="Home">
+      <span class="navbar__logo-mark">
+        <img src="images/logo.svg" alt="Smart Cable Services Logo" width="40" height="40">
+      </span>
+      <span class="navbar__logo-text">SMART <span>CABLE</span> <span class="navbar__logo-services">SERVICES</span></span>
+    </a>
+
+    <!-- Desktop Navigation -->
+    <div class="navbar__nav-wrap">
+      <span class="navbar__indicator" id="navbar-indicator" aria-hidden="true"></span>
+      <ul class="navbar__nav" id="navbar-nav">
+        <li><a href="#hero" class="navbar__link" id="nav-home">Home</a></li>
+        <li><a href="#products" class="navbar__link" id="nav-products">Products</a></li>
+        <li><a href="#brands" class="navbar__link" id="nav-brands">Brands</a></li>
+        <li><a href="#features" class="navbar__link" id="nav-features">Features</a></li>
+        <li><a href="#app" class="navbar__link" id="nav-app">App</a></li>
+        <li><a href="#testimonials" class="navbar__link" id="nav-testimonials">Reviews</a></li>
+        <li>
+          <a href="subscribe.html" class="navbar__link navbar__link--highlight" id="nav-subscribe">
+            <span class="navbar__pulse-dot" aria-hidden="true"></span>
+            Subscribe
+          </a>
+        </li>
+        <li><a href="#contact" class="navbar__link" id="nav-contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Actions -->
+    <div class="navbar__actions">
+      <!-- Theme Toggle -->
+      <button
+        type="button"
+        class="navbar__theme-toggle"
+        id="theme-toggle"
+        data-theme-toggle
+        data-magnetic
+        data-magnetic-strength="4"
+        aria-label="Switch to dark gallery mode"
+        aria-pressed="false"
+      >
+        <svg class="navbar__theme-icon navbar__theme-icon--sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2"></path>
+          <path d="M12 20v2"></path>
+          <path d="m4.93 4.93 1.41 1.41"></path>
+          <path d="m17.66 17.66 1.41 1.41"></path>
+          <path d="M2 12h2"></path>
+          <path d="M20 12h2"></path>
+          <path d="m6.34 17.66-1.41 1.41"></path>
+          <path d="m19.07 4.93-1.41 1.41"></path>
+        </svg>
+        <svg class="navbar__theme-icon navbar__theme-icon--moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+        </svg>
+      </button>
+
+      <a href="#products" class="btn btn--volt btn--sm navbar__cta" id="navbar-cta" data-magnetic data-cursor="Shop">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="8" cy="21" r="1"></circle>
+          <circle cx="19" cy="21" r="1"></circle>
+          <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path>
+        </svg>
+        Shop Now
+      </a>
+
+      <!-- Mobile Hamburger Toggle -->
+      <button type="button" class="navbar__toggle" id="navbar-toggle" aria-label="Open Menu" aria-expanded="false" aria-controls="navbar-mobile">
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Navigation Overlay -->
+  <div class="navbar__mobile" id="navbar-mobile" aria-hidden="true">
+    <div class="navbar__mobile-inner">
+      <div class="navbar__mobile-header">
+        <span class="eyebrow navbar__mobile-eyebrow">Index — Navigation</span>
+      </div>
+
+      <nav class="navbar__mobile-nav" aria-label="Mobile Navigation">
+        <a href="#hero" class="navbar__mobile-link" id="mobile-nav-home" style="--i: 0">
+          <span class="navbar__mobile-num">01</span>
+          <span class="navbar__mobile-mask"><span class="navbar__mobile-text">Home</span></span>
+        </a>
+        <a href="#products" class="navbar__mobile-link" id="mobile-nav-products" style="--i: 1">
+          <span class="navbar__mobile-num">02</span>
+          <span class="navbar__mobile-mask"><span class="navbar__mobile-text">Products</span></span>
+        </a>
+        <a href="#brands" class="navbar__mobile-link" id="mobile-nav-brands" style="--i: 2">
+          <span class="navbar__mobile-num">03</span>
+          <span class="navbar__mobile-mask"><span class="navbar__mobile-text">Brands</span></span>
+        </a>
+        <a href="#features" class="navbar__mobile-link" id="mobile-nav-features" style="--i: 3">
+          <span class="navbar__mobile-num">04</span>
+          <span class="navbar__mobile-mask"><span class="navbar__mobile-text">Features</span></span>
+        </a>
+        <a href="#app" class="navbar__mobile-link" id="mobile-nav-app" style="--i: 4">
+          <span class="navbar__mobile-num">05</span>
+          <span class="navbar__mobile-mask"><span class="navbar__mobile-text">App</span></span>
+        </a>
+        <a href="#testimonials" class="navbar__mobile-link" id="mobile-nav-testimonials" style="--i: 5">
+          <span class="navbar__mobile-num">06</span>
+          <span class="navbar__mobile-mask"><span class="navbar__mobile-text">Reviews</span></span>
+        </a>
+        <a href="subscribe.html" class="navbar__mobile-link navbar__mobile-link--highlight" id="mobile-nav-subscribe" style="--i: 6">
+          <span class="navbar__mobile-num">07</span>
+          <span class="navbar__mobile-mask"><span class="navbar__mobile-text">Subscribe</span></span>
+          <span class="navbar__pulse-dot" aria-hidden="true"></span>
+        </a>
+        <a href="#contact" class="navbar__mobile-link" id="mobile-nav-contact" style="--i: 7">
+          <span class="navbar__mobile-num">08</span>
+          <span class="navbar__mobile-mask"><span class="navbar__mobile-text">Contact</span></span>
+        </a>
+      </nav>
+
+      <div class="navbar__mobile-bottom">
+        <div class="navbar__mobile-cta">
+          <a href="#products" class="btn btn--volt btn--lg" id="mobile-navbar-cta" data-magnetic>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="8" cy="21" r="1"></circle>
+              <circle cx="19" cy="21" r="1"></circle>
+              <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path>
+            </svg>
+            Shop Now
+          </a>
+        </div>
+
+        <div class="navbar__mobile-contact">
+          <a href="tel:+19156665029" class="navbar__mobile-contact-link">+1 (915) 666-5029</a>
+          <a href="mailto:smart.cablesllc@gmail.com" class="navbar__mobile-contact-link">smart.cablesllc@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>

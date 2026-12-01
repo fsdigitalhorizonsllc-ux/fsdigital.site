@@ -1,0 +1,357 @@
+/* ==========================================================================
+   Smart Cable Services — Packages Page (css/packages.css)
+   Tall Editorial Plan Columns · Volt Recommended Plan · Clip-Path Comparison
+   ========================================================================== */
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  margin-bottom: var(--space-2xl);
+}
+
+.filter-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.65rem 1.2rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background-color: transparent;
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  color: var(--fg-muted);
+  transition:
+    background-color var(--dur-fast) var(--ease-out),
+    border-color var(--dur-fast) var(--ease-out),
+    color var(--dur-fast) var(--ease-out);
+}
+
+.filter-tab:hover {
+  color: var(--fg);
+  border-color: var(--fg);
+}
+
+.filter-tab--active {
+  background-color: var(--fg);
+  border-color: var(--fg);
+  color: var(--bg);
+}
+
+/* ── Tall Editorial Plan Columns ── */
+.packs__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+}
+
+@media (min-width: 720px) {
+  .packs__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1120px) {
+  .packs__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.pack-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 540px;
+  padding: clamp(1.75rem, 3vw, 2.5rem);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg);
+  color: var(--fg);
+  transition:
+    transform var(--dur-base) var(--ease-out),
+    box-shadow var(--dur-base) var(--ease-out),
+    border-color var(--dur-base) var(--ease-out);
+}
+
+[data-theme="dark"] .pack-card:not(.pack-card--featured) {
+  background-color: var(--surface);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .pack-card:not(.pack-card--featured) {
+    background-color: var(--surface);
+  }
+}
+
+.pack-card:hover {
+  transform: translate3d(0, -4px, 0);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--fg);
+}
+
+/* Recommended / Featured Plan in Volt */
+.pack-card--featured {
+  background-color: var(--volt);
+  color: var(--ink-fixed);
+  border-color: var(--ink-fixed);
+  --fg: var(--ink-fixed);
+  --fg-muted: rgba(14, 14, 17, 0.76);
+  --border: rgba(14, 14, 17, 0.14);
+  --border-strong: rgba(14, 14, 17, 0.28);
+}
+
+.pack-card__badge {
+  position: absolute;
+  top: var(--space-lg);
+  right: var(--space-lg);
+  padding: 0.4rem 0.9rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--ink-fixed);
+  color: var(--volt);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+}
+
+.pack-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+  margin-bottom: var(--space-lg);
+}
+
+.pack-card__icon-svg {
+  stroke-width: 1.5;
+}
+
+.pack-card__name {
+  font-family: var(--font-display);
+  font-size: var(--fs-xl);
+  font-weight: var(--fw-bold);
+  letter-spacing: -0.03em;
+  margin-bottom: var(--space-2xs);
+}
+
+.pack-card__channels {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  color: var(--fg-muted);
+  margin-bottom: var(--space-lg);
+}
+
+.pack-card__price {
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 3.5vw, 3rem);
+  font-weight: var(--fw-extrabold);
+  line-height: 1;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: var(--space-2xs);
+}
+
+.pack-card__price span {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-regular);
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  color: var(--fg-muted);
+}
+
+.pack-card__duration {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  color: var(--fg-muted);
+  padding-bottom: var(--space-lg);
+  margin-bottom: var(--space-lg);
+  border-bottom: 1px solid var(--border);
+}
+
+.pack-card__features {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: var(--space-xl);
+  flex: 1;
+}
+
+.pack-card__feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-size: var(--fs-sm);
+  line-height: var(--lh-snug);
+}
+
+.pack-card__feature-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.pack-card--featured .pack-card__feature-icon {
+  background-color: var(--ink-fixed);
+  color: var(--volt);
+  border-color: var(--ink-fixed);
+}
+
+.pack-card .btn {
+  width: 100%;
+  margin-top: auto;
+}
+
+.packs__compare-btn-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-2xl);
+}
+
+/* ── Comparison Section (Clip-Path Animated Open + Sticky Header Row) ── */
+.comparison-section {
+  background-color: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding-block: 0;
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  clip-path: inset(0 0 100% 0);
+  transition:
+    clip-path var(--dur-slow) var(--ease-out),
+    opacity var(--dur-base) var(--ease-out),
+    padding-block var(--dur-base) var(--ease-out),
+    max-height var(--dur-slow) var(--ease-out);
+  will-change: clip-path, opacity;
+}
+
+.comparison-section.is-open {
+  padding-block: clamp(3.5rem, 6vw, 6rem);
+  max-height: 2400px;
+  opacity: 1;
+  clip-path: inset(0 0 0% 0);
+}
+
+.comparison-section .section__header {
+  margin-bottom: var(--space-2xl);
+}
+
+.comparison-section .section__tag {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  color: var(--fg-muted);
+  margin-bottom: var(--space-xs);
+}
+
+.comparison-section .section__title {
+  font-size: var(--fs-2xl);
+  letter-spacing: var(--tracking-display);
+}
+
+.comparison-wrap {
+  max-height: 72vh;
+  overflow: auto;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg);
+}
+
+.comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 760px;
+  font-size: var(--fs-sm);
+}
+
+.comparison-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background-color: var(--bg);
+  color: var(--fg);
+  padding: 1.15rem 1rem;
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--border-strong);
+}
+
+.comparison-table thead th.highlight-col {
+  background-color: var(--volt);
+  color: var(--ink-fixed);
+}
+
+.comparison-table tbody td {
+  padding: 1rem;
+  border-bottom: 1px solid var(--border);
+  font-variant-numeric: tabular-nums;
+}
+
+.comparison-table tbody td:first-child {
+  font-weight: var(--fw-medium);
+}
+
+.comparison-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.comparison-table tbody td.highlight-col {
+  background-color: rgba(214, 255, 61, 0.16);
+  font-weight: var(--fw-semibold);
+}
+
+.comparison-table .check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: var(--volt);
+  color: var(--ink-fixed);
+}
+
+.comparison-table .cross {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  color: var(--fg-muted);
+  opacity: 0.45;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pack-card,
+  .comparison-section {
+    transition-duration: 0.01ms !important;
+  }
+
+  .comparison-section {
+    clip-path: none;
+  }
+}

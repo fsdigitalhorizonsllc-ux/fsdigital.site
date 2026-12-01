@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <title>Channels – Smart Cable Services</title>
+  <meta name="description" content="Browse 500+ channels available on Smart Cable Services. Filter by genre, search by name, and discover HD & 4K content across entertainment, sports, news, and more.">
+  <meta property="og:title" content="Channels – Smart Cable Services">
+  <meta property="og:description" content="Browse 500+ channels across every genre. HD and 4K content available.">
+  <meta name="robots" content="index, follow">
+  <!-- Theme Bootstrap (prevents flash of wrong theme) -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('smartcable-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Geist+Mono:wght@400..600&family=Geist:wght@400..600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/channels.css">
+</head>
+<body>
+
+  <div id="navbar-placeholder"></div>
+
+  <main>
+
+    <!-- ════════ PAGE HERO ════════ -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="page-hero__tag">Channel Guide</span>
+        <h1 class="page-hero__title" data-reveal-lines>500+ Channels, <span>One Box</span></h1>
+        <p class="page-hero__subtitle">Entertainment, sports, news, kids, movies, music — every genre, every language, in stunning HD.</p>
+      </div>
+    </section>
+
+    <!-- ════════ SEARCH + FILTERS + GRID ════════ -->
+    <section class="section" id="channels-section">
+      <div class="container">
+
+        <!-- Search Bar -->
+        <div class="search-bar animate-on-scroll">
+          <span class="search-bar__icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          </span>
+          <input type="text" class="search-bar__input" id="channel-search" placeholder="Search channels by name…" aria-label="Search channels">
+        </div>
+
+        <!-- Category Filters -->
+        <div class="filter-bar animate-on-scroll" data-filter-group="channel-grid">
+          <button class="filter-tab filter-tab--active" data-filter="all" id="ch-filter-all">All</button>
+          <button class="filter-tab" data-filter="entertainment" id="ch-filter-ent">Entertainment</button>
+          <button class="filter-tab" data-filter="sports" id="ch-filter-sports">Sports</button>
+          <button class="filter-tab" data-filter="news" id="ch-filter-news">News</button>
+          <button class="filter-tab" data-filter="movies" id="ch-filter-movies">Movies</button>
+          <button class="filter-tab" data-filter="kids" id="ch-filter-kids">Kids</button>
+          <button class="filter-tab" data-filter="music" id="ch-filter-music">Music</button>
+          <button class="filter-tab" data-filter="lifestyle" id="ch-filter-lifestyle">Lifestyle</button>
+        </div>
+
+        <!-- PRODUCTION WARNING: Hotlinked Wikimedia CDN logos below must be downloaded and swapped to local relative paths (e.g. images/channels/) before final production launch. -->
+        <div class="channel-grid" id="channel-grid">
+
+          <!-- Entertainment -->
+          <div class="channel-card animate-on-scroll" data-category="entertainment" data-channel-name="NBC">
+            <div class="channel-card__icon">
+              <img src="images/channels/nbc.svg" alt="NBC Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">NBC</div>
+              <div class="channel-card__genre">Entertainment</div>
+            </div>
+            <div class="channel-card__badges"><span class="badge badge--hd">HD</span></div>
+          </div>
+
+          <div class="channel-card animate-on-scroll" data-category="entertainment" data-channel-name="CBS">
+            <div class="channel-card__icon">
+              <img src="images/channels/cbs.svg" alt="CBS Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">CBS</div>
+              <div class="channel-card__genre">Entertainment</div>
+            </div>
+            <div class="channel-card__badges"><span class="badge badge--hd">HD</span></div>
+          </div>
+
+          <div class="channel-card animate-on-scroll" data-category="entertainment" data-channel-name="ABC">
+            <div class="channel-card__icon">
+              <img src="images/channels/abc.svg" alt="ABC Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">ABC</div>
+              <div class="channel-card__genre">Entertainment</div>
+            </div>
+            <div class="channel-card__badges"><span class="badge badge--hd">HD</span></div>
+          </div>
+
+          <div class="channel-card animate-on-scroll" data-category="entertainment" data-channel-name="FOX">
+            <div class="channel-card__icon">
+              <img src="images/channels/fox.svg" alt="FOX Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">FOX</div>
+              <div class="channel-card__genre">Entertainment</div>
+            </div>
+            <div class="channel-card__badges"><span class="badge badge--hd">HD</span></div>
+          </div>
+
+          <div class="channel-card animate-on-scroll" data-category="entertainment" data-channel-name="USA Network">
+            <div class="channel-card__icon">
+              <img src="images/channels/usa_network.svg" alt="USA Network Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">USA Network</div>
+              <div class="channel-card__genre">Entertainment</div>
+            </div>
+            <div class="channel-card__badges"></div>
+          </div>
+
+          <div class="channel-card animate-on-scroll" data-category="entertainment" data-channel-name="TBS">
+            <div class="channel-card__icon">
+              <img src="images/channels/tbs.svg" alt="TBS Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">TBS</div>
+              <div class="channel-card__genre">Entertainment</div>
+            </div>
+            <div class="channel-card__badges"><span class="badge badge--hd">HD</span></div>
+          </div>
+
+          <!-- Sports -->
+          <div class="channel-card animate-on-scroll" data-category="sports" data-channel-name="ESPN">
+            <div class="channel-card__icon">
+              <img src="images/channels/espn.svg" alt="ESPN Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">ESPN</div>
+              <div class="channel-card__genre">Sports</div>
+            </div>
+            <div class="channel-card__badges"><span class="badge badge--hd">HD</span></div>
+          </div>
+
+          <div class="channel-card animate-on-scroll" data-category="sports" data-channel-name="ESPN2">
+            <div class="channel-card__icon">
+              <img src="images/channels/espn2.svg" alt="ESPN2 Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">ESPN2</div>
+              <div class="channel-card__genre">Sports</div>
+            </div>
+            <div class="channel-card__badges"><span class="badge badge--hd">HD</span></div>
+          </div>
+
+          <div class="channel-card animate-on-scroll" data-category="sports" data-channel-name="NBC Sports">
+            <div class="channel-card__icon">
+              <img src="images/channels/nbc_sports.svg" alt="NBC Sports Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">NBC Sports</div>
+              <div class="channel-card__genre">Sports</div>
+            </div>
+            <div class="channel-card__badges"><span class="badge badge--hd">HD</span></div>
+          </div>
+
+          <div class="channel-card animate-on-scroll" data-category="sports" data-channel-name="Fox Sports 1">
+            <div class="channel-card__icon">
+              <img src="images/channels/fs1.svg" alt="Fox Sports 1 Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">FS1</div>
+              <div class="channel-card__genre">Sports</div>
+            </div>
+            <div class="channel-card__badges"><span class="badge badge--hd">HD</span></div>
+          </div>
+
+          <!-- News -->
+          <div class="channel-card animate-on-scroll" data-category="news" data-channel-name="CNN">
+            <div class="channel-card__icon">
+              <img src="images/channels/cnn.svg" alt="CNN Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">CNN</div>
+              <div class="channel-card__genre">News</div>
+            </div>
+            <div class="channel-card__badges"><span class="badge badge--hd">HD</span></div>
+          </div>
+
+          <div class="channel-card animate-on-scroll" data-category="news" data-channel-name="MSNBC">
+            <div class="channel-card__icon">
+              <img src="images/channels/msnbc.svg" alt="MSNBC Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">MSNBC</div>
+              <div class="channel-card__genre">News</div>
+            </div>
+            <div class="channel-card__badges"><span class="badge badge--hd">HD</span></div>
+          </div>
+
+          <div class="channel-card animate-on-scroll" data-category="news" data-channel-name="Fox News">
+            <div class="channel-card__icon">
+              <img src="images/channels/fox_news.svg" alt="Fox News Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">Fox News</div>
+              <div class="channel-card__genre">News</div>
+            </div>
+            <div class="channel-card__badges"><span class="badge badge--hd">HD</span></div>
+          </div>
+
+          <div class="channel-card animate-on-scroll" data-category="news" data-channel-name="BBC News">
+            <div class="channel-card__icon">
+              <img src="images/channels/bbc_news.svg" alt="BBC News Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">BBC News</div>
+              <div class="channel-card__genre">News</div>
+            </div>
+            <div class="channel-card__badges"></div>
+          </div>
+
+          <!-- Movies -->
+          <div class="channel-card animate-on-scroll" data-category="movies" data-channel-name="HBO">
+            <div class="channel-card__icon">
+              <img src="images/channels/hbo.svg" alt="HBO Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">HBO</div>
+              <div class="channel-card__genre">Premium Movies</div>
+            </div>
+            <div class="channel-card__badges"><span class="badge badge--hd">HD</span></div>
+          </div>
+
+          <div class="channel-card animate-on-scroll" data-category="movies" data-channel-name="Showtime">
+            <div class="channel-card__icon">
+              <img src="images/channels/showtime.svg" alt="Showtime Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">Showtime</div>
+              <div class="channel-card__genre">Premium Movies</div>
+            </div>
+            <div class="channel-card__badges"><span class="badge badge--hd">HD</span></div>
+          </div>
+
+          <div class="channel-card animate-on-scroll" data-category="movies" data-channel-name="Cinemax">
+            <div class="channel-card__icon">
+              <img src="images/channels/cinemax.svg" alt="Cinemax Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">Cinemax</div>
+              <div class="channel-card__genre">Premium Movies</div>
+            </div>
+            <div class="channel-card__badges"><span class="badge badge--hd">HD</span></div>
+          </div>
+
+          <div class="channel-card animate-on-scroll" data-category="movies" data-channel-name="Starz">
+            <div class="channel-card__icon">
+              <img src="images/channels/starz.svg" alt="Starz Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">Starz</div>
+              <div class="channel-card__genre">Premium Movies</div>
+            </div>
+            <div class="channel-card__badges"><span class="badge badge--hd">HD</span></div>
+          </div>
+
+          <!-- Kids -->
+          <div class="channel-card animate-on-scroll" data-category="kids" data-channel-name="Cartoon Network">
+            <div class="channel-card__icon">
+              <img src="images/channels/cartoon_network.svg" alt="Cartoon Network Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">Cartoon Network</div>
+              <div class="channel-card__genre">Kids</div>
+            </div>
+            <div class="channel-card__badges"><span class="badge badge--hd">HD</span></div>
+          </div>
+
+          <div class="channel-card animate-on-scroll" data-category="kids" data-channel-name="Nickelodeon">
+            <div class="channel-card__icon">
+              <img src="images/channels/nickelodeon.svg" alt="Nickelodeon Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">Nickelodeon</div>
+              <div class="channel-card__genre">Kids</div>
+            </div>
+            <div class="channel-card__badges"><span class="badge badge--hd">HD</span></div>
+          </div>
+
+          <div class="channel-card animate-on-scroll" data-category="kids" data-channel-name="Disney Channel">
+            <div class="channel-card__icon">
+              <img src="images/channels/disney_channel.svg" alt="Disney Channel Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">Disney Channel</div>
+              <div class="channel-card__genre">Kids</div>
+            </div>
+            <div class="channel-card__badges"><span class="badge badge--hd">HD</span></div>
+          </div>
+
+          <div class="channel-card animate-on-scroll" data-category="kids" data-channel-name="Disney XD">
+            <div class="channel-card__icon">
+              <img src="images/channels/disney_xd.svg" alt="Disney XD Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">Disney XD</div>
+              <div class="channel-card__genre">Kids</div>
+            </div>
+            <div class="channel-card__badges"></div>
+          </div>
+
+          <!-- Music -->
+          <div class="channel-card animate-on-scroll" data-category="music" data-channel-name="MTV">
+            <div class="channel-card__icon">
+              <img src="images/channels/mtv.svg" alt="MTV Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">MTV</div>
+              <div class="channel-card__genre">Music / Youth</div>
+            </div>
+            <div class="channel-card__badges"><span class="badge badge--hd">HD</span></div>
+          </div>
+
+          <div class="channel-card animate-on-scroll" data-category="music" data-channel-name="VH1">
+            <div class="channel-card__icon">
+              <img src="images/channels/vh1.svg" alt="VH1 Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">VH1</div>
+              <div class="channel-card__genre">Music</div>
+            </div>
+            <div class="channel-card__badges"><span class="badge badge--hd">HD</span></div>
+          </div>
+
+          <div class="channel-card animate-on-scroll" data-category="music" data-channel-name="Fuse">
+            <div class="channel-card__icon">
+              <img src="images/channels/fuse.png" alt="Fuse Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">Fuse</div>
+              <div class="channel-card__genre">Music</div>
+            </div>
+            <div class="channel-card__badges"></div>
+          </div>
+
+          <!-- Lifestyle -->
+          <div class="channel-card animate-on-scroll" data-category="lifestyle" data-channel-name="Discovery">
+            <div class="channel-card__icon">
+              <img src="images/channels/discovery.svg" alt="Discovery Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">Discovery</div>
+              <div class="channel-card__genre">Infotainment</div>
+            </div>
+            <div class="channel-card__badges"><span class="badge badge--hd">HD</span></div>
+          </div>
+
+          <div class="channel-card animate-on-scroll" data-category="lifestyle" data-channel-name="National Geographic">
+            <div class="channel-card__icon">
+              <img src="images/channels/national_geographic.svg" alt="National Geographic Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">National Geographic</div>
+              <div class="channel-card__genre">Infotainment</div>
+            </div>
+            <div class="channel-card__badges"><span class="badge badge--hd">HD</span></div>
+          </div>
+
+          <div class="channel-card animate-on-scroll" data-category="lifestyle" data-channel-name="TLC">
+            <div class="channel-card__icon">
+              <img src="images/channels/tlc.svg" alt="TLC Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">TLC</div>
+              <div class="channel-card__genre">Lifestyle</div>
+            </div>
+            <div class="channel-card__badges"><span class="badge badge--hd">HD</span></div>
+          </div>
+
+          <div class="channel-card animate-on-scroll" data-category="lifestyle" data-channel-name="History Channel">
+            <div class="channel-card__icon">
+              <img src="images/channels/history_channel.svg" alt="History Channel Official Logo" class="channel-logo" loading="lazy" width="80" height="50">
+            </div>
+            <div class="channel-card__info">
+              <div class="channel-card__name">History Channel</div>
+              <div class="channel-card__genre">Infotainment</div>
+            </div>
+            <div class="channel-card__badges"><span class="badge badge--hd">HD</span></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════ CTA ════════ -->
+    <section class="cta-banner">
+      <div class="container">
+        <h2 class="cta-banner__title" data-reveal-lines>Want All These Channels?</h2>
+        <p class="cta-banner__desc animate-on-scroll">Get started with Smart Cable Services's Ultimate Pack and unlock 500+ channels in HD &amp; 4K.</p>
+        <div class="cta-banner__actions animate-on-scroll">
+          <a href="packages.html" class="btn btn--dark btn--lg" id="ch-cta-plans">View Plans</a>
+          <a href="support.html" class="btn btn--secondary btn--lg" id="ch-cta-support">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="js/components.js"></script>
+  <script src="js/main.js" defer></script>
+
+  <!-- Pinned Motion Libraries (Lenis + GSAP 3.13) -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.1/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js" defer></script>
+  <script type="module">
+    import { init } from './js/motion.js';
+    init();
+  </script>
+</body>
+</html>

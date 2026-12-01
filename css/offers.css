@@ -1,0 +1,332 @@
+/* ==========================================================================
+   Smart Cable Services — Offers Page (css/offers.css)
+   Alternating Large Paper / Ink Banners · Big Display Headlines · Mono Badges
+   ========================================================================== */
+
+#promos .container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+/* ── Alternating Paper / Ink Editorial Promo Banners ── */
+.promo-banner {
+  position: relative;
+  padding: clamp(2.5rem, 5vw, 4.5rem);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-strong);
+  background-color: var(--ink-fixed);
+  color: var(--paper-fixed);
+  --fg: var(--paper-fixed);
+  --bg: var(--ink-fixed);
+  --fg-muted: var(--graphite-light);
+  --border: rgba(244, 243, 239, 0.16);
+  --border-strong: rgba(244, 243, 239, 0.3);
+  transition: transform var(--dur-base) var(--ease-out), box-shadow var(--dur-base) var(--ease-out);
+}
+
+.promo-banner:nth-child(even) {
+  background-color: var(--bg);
+  background: var(--paper);
+  color: var(--ink-fixed);
+  --fg: var(--ink-fixed);
+  --bg: var(--paper);
+  --fg-muted: var(--graphite);
+  --border: var(--hairline);
+  --border-strong: var(--hairline-strong);
+}
+
+[data-theme="dark"] .promo-banner:nth-child(even) {
+  background-color: var(--surface);
+  color: var(--paper-fixed);
+  --fg: var(--paper-fixed);
+  --bg: var(--surface);
+  --fg-muted: var(--graphite-light);
+  --border: rgba(244, 243, 239, 0.16);
+  --border-strong: rgba(244, 243, 239, 0.3);
+}
+
+.promo-banner:hover {
+  transform: translate3d(0, -3px, 0);
+  box-shadow: var(--shadow-hover);
+}
+
+.promo-banner__content {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+@media (min-width: 900px) {
+  .promo-banner__content {
+    grid-template-columns: 1fr auto;
+  }
+}
+
+.promo-banner__title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4.5vw, 3.75rem);
+  font-weight: var(--fw-extrabold);
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.promo-banner__title svg {
+  width: 32px;
+  height: 32px;
+  stroke-width: 1.5;
+  flex-shrink: 0;
+  color: var(--volt);
+}
+
+.promo-banner:nth-child(even) .promo-banner__title svg {
+  color: inherit;
+}
+
+.promo-banner__desc {
+  font-size: var(--fs-md);
+  color: var(--fg-muted);
+  max-width: 54ch;
+  grid-column: 1;
+}
+
+.promo-banner .btn {
+  justify-self: start;
+}
+
+@media (min-width: 900px) {
+  .promo-banner .btn {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    justify-self: end;
+  }
+}
+
+/* ── Deals Section ── */
+#deals .section__header {
+  margin-bottom: var(--space-2xl);
+}
+
+#deals .section__tag {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  color: var(--fg-muted);
+  margin-bottom: var(--space-xs);
+}
+
+#deals .section__title {
+  font-size: var(--fs-3xl);
+  letter-spacing: -0.04em;
+  margin-bottom: var(--space-xs);
+}
+
+#deals .section__subtitle {
+  font-size: var(--fs-md);
+  color: var(--fg-muted);
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  margin-bottom: var(--space-2xl);
+}
+
+.filter-tab {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.65rem 1.2rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background-color: transparent;
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  color: var(--fg-muted);
+  transition:
+    background-color var(--dur-fast) var(--ease-out),
+    border-color var(--dur-fast) var(--ease-out),
+    color var(--dur-fast) var(--ease-out);
+}
+
+.filter-tab:hover {
+  color: var(--fg);
+  border-color: var(--fg);
+}
+
+.filter-tab--active {
+  background-color: var(--fg);
+  border-color: var(--fg);
+  color: var(--bg);
+}
+
+/* ── Offer Cards as Large Alternating Paper / Ink Banners ── */
+.offer-grid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.offer-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md) var(--space-xl);
+  align-items: center;
+  padding: clamp(2rem, 4vw, 3.25rem);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg);
+  color: var(--fg);
+  transition: transform var(--dur-base) var(--ease-out), box-shadow var(--dur-base) var(--ease-out);
+}
+
+.offer-card:nth-child(even) {
+  background-color: var(--ink-fixed);
+  color: var(--paper-fixed);
+  border-color: var(--ink-fixed);
+  --fg: var(--paper-fixed);
+  --fg-muted: var(--graphite-light);
+  --border: rgba(244, 243, 239, 0.16);
+  --border-strong: rgba(244, 243, 239, 0.3);
+}
+
+[data-theme="dark"] .offer-card:nth-child(odd) {
+  background-color: var(--surface);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .offer-card:nth-child(odd) {
+    background-color: var(--surface);
+  }
+}
+
+.offer-card:hover {
+  transform: translate3d(0, -3px, 0);
+  box-shadow: var(--shadow-hover);
+}
+
+@media (min-width: 900px) {
+  .offer-card {
+    grid-template-columns: 1.4fr auto;
+    grid-template-areas:
+      "head  foot"
+      "title foot"
+      "desc  foot";
+  }
+
+  .offer-card__header { grid-area: head; }
+  .offer-card__title  { grid-area: title; }
+  .offer-card__desc   { grid-area: desc; }
+  .offer-card__footer { grid-area: foot; justify-self: end; text-align: right; }
+}
+
+.offer-card__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.offer-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+}
+
+.offer-card__icon-svg {
+  stroke-width: 1.5;
+}
+
+.offer-card__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3.2vw, 2.75rem);
+  font-weight: var(--fw-extrabold);
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+}
+
+.offer-card__desc {
+  font-size: var(--fs-base);
+  color: var(--fg-muted);
+  max-width: 58ch;
+}
+
+.offer-card__footer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-sm);
+}
+
+@media (min-width: 900px) {
+  .offer-card__footer {
+    align-items: flex-end;
+  }
+}
+
+.offer-card__price {
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 3vw, 2.65rem);
+  font-weight: var(--fw-extrabold);
+  line-height: 1;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+}
+
+.offer-card__price-old {
+  font-family: var(--font-mono);
+  font-size: var(--fs-sm);
+  text-decoration: line-through;
+  color: var(--fg-muted);
+  margin-left: 0.5rem;
+}
+
+/* Countdown-style Geist Mono Validity & Discount Badges */
+.validity-badge,
+.discount-ribbon {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 0.85rem;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--border-strong);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+}
+
+.validity-badge--active {
+  background-color: var(--volt);
+  color: var(--ink-fixed);
+  border-color: var(--ink-fixed);
+}
+
+.validity-badge--limited {
+  background-color: rgba(255, 77, 26, 0.14);
+  color: var(--signal);
+  border-color: var(--signal);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .promo-banner,
+  .offer-card {
+    transition-duration: 0.01ms !important;
+  }
+}

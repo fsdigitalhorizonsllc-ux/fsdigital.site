@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <title>Offers &amp; Deals – Smart Cable Services</title>
+  <meta name="description" content="Grab the best Smart Cable Services offers, seasonal discounts, and limited-time deals. Save big on HD packages, OTT bundles, and new connections.">
+  <meta property="og:title" content="Offers & Deals – Smart Cable Services">
+  <meta property="og:description" content="Exclusive deals and seasonal promotions on Smart Cable Services plans.">
+  <meta name="robots" content="index, follow">
+  <!-- Theme Bootstrap (prevents flash of wrong theme) -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('smartcable-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Geist+Mono:wght@400..600&family=Geist:wght@400..600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/offers.css">
+</head>
+<body>
+
+  <div id="navbar-placeholder"></div>
+
+  <main>
+
+    <!-- ════════ PAGE HERO ════════ -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="page-hero__tag">Special Deals</span>
+        <h1 class="page-hero__title" data-reveal-lines>Exclusive <span>Offers</span> for You</h1>
+        <p class="page-hero__subtitle">Limited-time promotions, seasonal discounts, and bundle deals. Don't miss out!</p>
+      </div>
+    </section>
+
+    <!-- ════════ PROMOTIONAL BANNERS ════════ -->
+    <section class="section" id="promos">
+      <div class="container">
+
+        <!-- Promo Banner 1 -->
+        <div class="promo-banner promo-banner--orange animate-on-scroll" id="promo-summer">
+          <div class="promo-banner__content">
+            <h2 class="promo-banner__title">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+              Summer Mega Sale
+            </h2>
+            <p class="promo-banner__desc">Get 3 months FREE when you subscribe to any annual plan. Offer valid until July 31, 2026.</p>
+            <a href="packages.html" class="btn btn--dark btn--lg" id="promo-summer-cta">Claim Offer</a>
+          </div>
+        </div>
+
+        <!-- Promo Banner 2 -->
+        <div class="promo-banner promo-banner--purple animate-on-scroll" id="promo-ott">
+          <div class="promo-banner__content">
+            <h2 class="promo-banner__title">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect><line x1="7" y1="2" x2="7" y2="22"></line><line x1="17" y1="2" x2="17" y2="22"></line><line x1="2" y1="12" x2="22" y2="12"></line><line x1="2" y1="7" x2="7" y2="7"></line><line x1="2" y1="17" x2="7" y2="17"></line><line x1="17" y1="17" x2="22" y2="17"></line><line x1="17" y1="7" x2="22" y2="7"></line></svg>
+              OTT Super Bundle
+            </h2>
+            <p class="promo-banner__desc">Netflix + Prime + Disney+ at just $19.99/month extra with any Premium or Ultimate plan. Stream everywhere!</p>
+            <a href="packages.html" class="btn btn--dark btn--lg" id="promo-ott-cta">Get Bundle</a>
+          </div>
+        </div>
+
+        <!-- Promo Banner 3 -->
+        <div class="promo-banner promo-banner--teal animate-on-scroll" id="promo-referral">
+          <div class="promo-banner__content">
+            <h2 class="promo-banner__title">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 12 20 22 4 22 4 12"></polyline><rect x="2" y="7" width="20" height="5"></rect><line x1="12" y1="22" x2="12" y2="7"></line><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"></path><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path></svg>
+              Refer &amp; Earn $50
+            </h2>
+            <p class="promo-banner__desc">Refer a friend to Smart Cable Services and both of you get $50 recharge credit. Unlimited referrals!</p>
+            <a href="support.html" class="btn btn--dark btn--lg" id="promo-referral-cta">Start Referring</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ════════ DISCOUNT CARDS ════════ -->
+    <section class="section section--light" id="deals">
+      <div class="container">
+        <div class="section__header animate-on-scroll">
+          <span class="section__tag">Current Deals</span>
+          <h2 class="section__title" data-reveal-lines>Save More, Watch More</h2>
+          <p class="section__subtitle">Active offers you can grab right now. Check validity and don't miss out!</p>
+        </div>
+
+        <!-- Filter -->
+        <div class="filter-bar animate-on-scroll" data-filter-group="offers-grid">
+          <button class="filter-tab filter-tab--active" data-filter="all" id="offer-filter-all">All Offers</button>
+          <button class="filter-tab" data-filter="new-connection" id="offer-filter-new">New Connection</button>
+          <button class="filter-tab" data-filter="upgrade" id="offer-filter-upgrade">Upgrades</button>
+          <button class="filter-tab" data-filter="recharge" id="offer-filter-recharge">Recharge</button>
+          <button class="filter-tab" data-filter="festive" id="offer-filter-festive">Festive</button>
+        </div>
+
+        <div class="offer-grid" id="offers-grid">
+
+          <!-- Offer 1 -->
+          <div class="offer-card animate-on-scroll" data-category="new-connection" id="offer-new-free-install">
+            <div class="offer-card__header">
+              <div class="offer-card__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="offer-card__icon-svg"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+              </div>
+              <span class="validity-badge validity-badge--active">● Active</span>
+            </div>
+            <h3 class="offer-card__title">Free Installation</h3>
+            <p class="offer-card__desc">Get a brand new Smart Cable Services connection with completely free installation on any plan above $24.99/month.</p>
+            <div class="offer-card__footer">
+              <div>
+                <span class="offer-card__price">$0</span>
+                <span class="offer-card__price-old">$99.99</span>
+              </div>
+              <span class="validity-badge validity-badge--active">Valid till Aug 2026</span>
+            </div>
+          </div>
+
+          <!-- Offer 2 -->
+          <div class="offer-card animate-on-scroll" data-category="upgrade" id="offer-upgrade-hd">
+            <div class="discount-ribbon">50% OFF</div>
+            <div class="offer-card__header">
+              <div class="offer-card__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="offer-card__icon-svg"><rect x="2" y="7" width="20" height="15" rx="2" ry="2"></rect><polyline points="17 2 12 7 7 2"></polyline></svg>
+              </div>
+              <span class="validity-badge validity-badge--limited"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>Limited</span>
+            </div>
+            <h3 class="offer-card__title">HD Upgrade at Half Price</h3>
+            <p class="offer-card__desc">Upgrade from SD to HD set top box at just $49.99 instead of $99.99. Crystal-clear picture quality awaits.</p>
+            <div class="offer-card__footer">
+              <div>
+                <span class="offer-card__price">$49.99</span>
+                <span class="offer-card__price-old">$99.99</span>
+              </div>
+              <span class="validity-badge validity-badge--limited">Ends 30 Jun 2026</span>
+            </div>
+          </div>
+
+          <!-- Offer 3 -->
+          <div class="offer-card animate-on-scroll" data-category="recharge" id="offer-recharge-cashback">
+            <div class="offer-card__header">
+              <div class="offer-card__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="offer-card__icon-svg"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+              </div>
+              <span class="validity-badge validity-badge--active">● Active</span>
+            </div>
+            <h3 class="offer-card__title">20% Cashback on Recharge</h3>
+            <p class="offer-card__desc">Recharge via the Smart Cable Services app and get 20% cashback up to $10 on your first transaction every month.</p>
+            <div class="offer-card__footer">
+              <div>
+                <span class="offer-card__price">20% Back</span>
+              </div>
+              <span class="validity-badge validity-badge--active">Ongoing</span>
+            </div>
+          </div>
+
+          <!-- Offer 4 -->
+          <div class="offer-card animate-on-scroll" data-category="festive" id="offer-festive-diwali">
+            <div class="offer-card__header">
+              <div class="offer-card__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="offer-card__icon-svg"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path></svg>
+              </div>
+              <span class="validity-badge validity-badge--limited"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>Upcoming</span>
+            </div>
+            <h3 class="offer-card__title">Festival Bonanza Pack</h3>
+            <p class="offer-card__desc">Subscribe to the Premium Pack during the festival season and get 2 months extra absolutely free!</p>
+            <div class="offer-card__footer">
+              <div>
+                <span class="offer-card__price">$39.99</span>
+                <span class="offer-card__price-old">$59.99</span>
+              </div>
+              <span class="validity-badge validity-badge--limited">Oct–Nov 2026</span>
+            </div>
+          </div>
+
+          <!-- Offer 5 -->
+          <div class="offer-card animate-on-scroll" data-category="new-connection" id="offer-new-stb">
+            <div class="offer-card__header">
+              <div class="offer-card__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="offer-card__icon-svg"><polyline points="21 16 12 21 3 16 3 8 12 3 21 8 21 16"></polyline><polyline points="3 8 12 13 21 8"></polyline><line x1="12" y1="21" x2="12" y2="13"></line></svg>
+              </div>
+              <span class="validity-badge validity-badge--active">● Active</span>
+            </div>
+            <h3 class="offer-card__title">Smart STB at $99.99</h3>
+            <p class="offer-card__desc">Get the 4K Smart Set Top Box with voice remote for just $99.99 when you subscribe to a 6-month plan.</p>
+            <div class="offer-card__footer">
+              <div>
+                <span class="offer-card__price">$99.99</span>
+                <span class="offer-card__price-old">$249.99</span>
+              </div>
+              <span class="validity-badge validity-badge--active">Valid till Sep 2026</span>
+            </div>
+          </div>
+
+          <!-- Offer 6 -->
+          <div class="offer-card animate-on-scroll" data-category="upgrade" id="offer-upgrade-4k">
+            <div class="offer-card__header">
+              <div class="offer-card__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="offer-card__icon-svg"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+              </div>
+              <span class="validity-badge validity-badge--active">● Active</span>
+            </div>
+            <h3 class="offer-card__title">Free 4K Upgrade</h3>
+            <p class="offer-card__desc">Existing Premium or Ultimate subscribers can upgrade to the 4K Dolby Atmos box at no extra charge.</p>
+            <div class="offer-card__footer">
+              <div>
+                <span class="offer-card__price">Free</span>
+                <span class="offer-card__price-old">$149.99</span>
+              </div>
+              <span class="validity-badge validity-badge--active">Ongoing</span>
+            </div>
+          </div>
+
+          <!-- Offer 7 -->
+          <div class="offer-card animate-on-scroll" data-category="recharge" id="offer-annual-save">
+            <div class="offer-card__header">
+              <div class="offer-card__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="offer-card__icon-svg"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+              </div>
+              <span class="validity-badge validity-badge--active">● Active</span>
+            </div>
+            <h3 class="offer-card__title">Annual Plan: Save 25%</h3>
+            <p class="offer-card__desc">Switch to an annual plan on any pack and save 25% compared to monthly billing. Cancel anytime.</p>
+            <div class="offer-card__footer">
+              <div>
+                <span class="offer-card__price">25% Off</span>
+              </div>
+              <span class="validity-badge validity-badge--active">Ongoing</span>
+            </div>
+          </div>
+
+          <!-- Offer 8 -->
+          <div class="offer-card animate-on-scroll" data-category="festive" id="offer-independence">
+            <div class="offer-card__header">
+              <div class="offer-card__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="offer-card__icon-svg"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>
+              </div>
+              <span class="validity-badge validity-badge--limited"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>Upcoming</span>
+            </div>
+            <h3 class="offer-card__title">4th of July Special</h3>
+            <p class="offer-card__desc">Flat $15 off on all plans! Celebrate with unlimited entertainment. Use code: FREEDOM15.</p>
+            <div class="offer-card__footer">
+              <div>
+                <span class="offer-card__price">$15 Off</span>
+              </div>
+              <span class="validity-badge validity-badge--limited">July 1–7, 2026</span>
+            </div>
+          </div>
+
+          <!-- Offer 9 -->
+          <div class="offer-card animate-on-scroll" data-category="recharge" id="offer-digital-wallet">
+            <div class="offer-card__header">
+              <div class="offer-card__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="offer-card__icon-svg"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+              </div>
+              <span class="validity-badge validity-badge--active">● Active</span>
+            </div>
+            <h3 class="offer-card__title">Digital Wallet Bonus</h3>
+            <p class="offer-card__desc">Pay via Apple Pay, Google Pay, or Venmo and get $5 extra credit added to your Smart Cable Services account instantly.</p>
+            <div class="offer-card__footer">
+              <div>
+                <span class="offer-card__price">$5 Extra</span>
+              </div>
+              <span class="validity-badge validity-badge--active">Ongoing</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════ CTA ════════ -->
+    <section class="cta-banner">
+      <div class="container">
+        <h2 class="cta-banner__title" data-reveal-lines>Have Questions About an Offer?</h2>
+        <p class="cta-banner__desc animate-on-scroll">Our team is ready to help you pick the best deal. Reach out anytime!</p>
+        <div class="cta-banner__actions animate-on-scroll">
+          <a href="support.html" class="btn btn--dark btn--lg" id="offers-cta-support">Contact Support</a>
+          <a href="packages.html" class="btn btn--secondary btn--lg" id="offers-cta-plans">View All Plans</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="js/components.js"></script>
+  <script src="js/main.js" defer></script>
+
+  <!-- Pinned Motion Libraries (Lenis + GSAP 3.13) -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.1/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js" defer></script>
+  <script type="module">
+    import { init } from './js/motion.js';
+    init();
+  </script>
+</body>
+</html>

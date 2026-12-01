@@ -1,0 +1,614 @@
+/* ==========================================================================
+   Smart Cable Services — Gallery Mode Navbar (css/navbar.css)
+   • Top state: full-width transparent, single hairline underneath
+   • Scrolled state: floating centered capsule via transform + ::before scale
+   • Sliding Volt active-link indicator · Ink Subscribe pill + Signal pulse
+   • 2px top scroll-progress scaleX bar · Sun/Moon crossfade toggle
+   • Full-screen Ink mobile overlay with circular clip-path reveal
+   ========================================================================== */
+
+/* ── Top 2px Scroll Progress Line ── */
+.navbar__progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  z-index: calc(var(--z-overlay) + 20);
+  background-color: var(--ink-fixed);
+  transform-origin: left center;
+  transform: scaleX(var(--scroll-progress, 0));
+  pointer-events: none;
+  will-change: transform;
+}
+
+[data-theme="dark"] .navbar__progress {
+  background-color: var(--volt);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .navbar__progress {
+    background-color: var(--volt);
+  }
+}
+
+/* ── Navbar Shell ── */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: var(--z-overlay);
+  pointer-events: none;
+  view-transition-name: site-navbar;
+}
+
+/* Full-width bottom hairline in top transparent state */
+.navbar::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background-color: var(--border);
+  opacity: 1;
+  transform-origin: center;
+  transform: scaleX(1);
+  transition:
+    opacity var(--dur-base) var(--ease-out),
+    transform var(--dur-base) var(--ease-out);
+  pointer-events: none;
+}
+
+.navbar--scrolled::after {
+  opacity: 0;
+  transform: scaleX(0.92);
+}
+
+/* ── Inner Bar Container (morphs via transform, never width) ── */
+.navbar__inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  max-width: min(var(--container-max), calc(100% - 24px));
+  height: var(--navbar-height);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  pointer-events: auto;
+  transform: translate3d(0, 0, 0);
+  transition:
+    transform var(--dur-base) var(--ease-out),
+    padding var(--dur-base) var(--ease-out);
+  will-change: transform;
+}
+
+/* Floating capsule backdrop via pseudo-element scaling in */
+.navbar__inner::before {
+  content: '';
+  position: absolute;
+  inset: 6px 0;
+  z-index: -1;
+  border-radius: 999px;
+  background-color: rgba(244, 243, 239, 0.80);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--border);
+  box-shadow: 0 18px 44px -18px rgba(14, 14, 17, 0.14);
+  opacity: 0;
+  transform: scale(0.97, 0.86);
+  transition:
+    opacity var(--dur-base) var(--ease-out),
+    transform var(--dur-base) var(--ease-out),
+    background-color var(--dur-base) var(--ease-out),
+    border-color var(--dur-base) var(--ease-out);
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+[data-theme="dark"] .navbar__inner::before {
+  background-color: rgba(23, 23, 27, 0.80);
+  box-shadow: 0 20px 48px -16px rgba(0, 0, 0, 0.55);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .navbar__inner::before {
+    background-color: rgba(23, 23, 27, 0.80);
+    box-shadow: 0 20px 48px -16px rgba(0, 0, 0, 0.55);
+  }
+}
+
+.navbar--scrolled .navbar__inner {
+  transform: translate3d(0, 12px, 0);
+  padding-inline: clamp(1rem, 2vw, 1.5rem);
+}
+
+.navbar--scrolled .navbar__inner::before {
+  opacity: 1;
+  transform: scale(1, 1);
+}
+
+/* ── Logo ── */
+.navbar__logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 2;
+  view-transition-name: site-logo;
+}
+
+.navbar__logo-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: var(--ink-fixed);
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+  flex-shrink: 0;
+}
+
+.navbar__logo-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.navbar__logo-text {
+  font-family: var(--font-display);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-extrabold);
+  letter-spacing: -0.02em;
+  color: var(--fg);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.navbar__logo-text > span {
+  font-weight: var(--fw-semibold);
+}
+
+.navbar__logo-services {
+  font-family: var(--font-mono);
+  font-size: var(--fs-2xs);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--tracking-mono);
+  color: var(--fg-muted);
+  margin-left: 0.2rem;
+}
+
+/* ── Centered Desktop Nav + Sliding Volt Indicator ── */
+.navbar__nav-wrap {
+  position: relative;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar__indicator {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 0;
+  height: 34px;
+  margin-top: -17px;
+  border-radius: 999px;
+  background-color: var(--volt);
+  transform: translate3d(0, 0, 0);
+  opacity: 0;
+  z-index: 0;
+  pointer-events: none;
+  transition:
+    transform var(--dur-base) var(--ease-out),
+    width var(--dur-base) var(--ease-out),
+    opacity var(--dur-fast) var(--ease-out);
+}
+
+.navbar__indicator.is-visible {
+  opacity: 1;
+}
+
+.navbar__nav {
+  position: static;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.125rem;
+}
+
+.navbar__link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0.8rem;
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-medium);
+  color: var(--fg-muted);
+  white-space: nowrap;
+  transition: color var(--dur-fast) var(--ease-out);
+}
+
+.navbar__link:hover,
+.navbar__link:focus-visible {
+  color: var(--fg);
+}
+
+.navbar__link--active {
+  color: var(--ink-fixed);
+}
+
+.navbar__link--active:hover,
+.navbar__link--active:focus-visible {
+  color: var(--ink-fixed);
+}
+
+/* Subscribe Ink Pill + Pulsing Signal Dot */
+.navbar__link--highlight {
+  background-color: var(--ink-fixed);
+  color: var(--paper-fixed);
+  padding: 0.45rem 0.9rem;
+  margin-inline: 0.2rem;
+  border: 1px solid rgba(244, 243, 239, 0.14);
+}
+
+[data-theme="dark"] .navbar__link--highlight {
+  background-color: var(--paper-fixed);
+  color: var(--ink-fixed);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .navbar__link--highlight {
+    background-color: var(--paper-fixed);
+    color: var(--ink-fixed);
+  }
+}
+
+.navbar__link--highlight:hover,
+.navbar__link--highlight:focus-visible,
+.navbar__link--highlight.navbar__link--active {
+  background-color: var(--volt);
+  color: var(--ink-fixed);
+  border-color: var(--ink-fixed);
+}
+
+@keyframes signalPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.45);
+    opacity: 0.45;
+  }
+}
+
+.navbar__pulse-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--signal);
+  flex-shrink: 0;
+  animation: signalPulse 1.8s var(--ease-in-out) infinite;
+  will-change: transform, opacity;
+}
+
+/* ── Right Actions (Theme Toggle + Shop Now + Mobile Toggle) ── */
+.navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  position: relative;
+  z-index: 2;
+}
+
+.navbar__theme-toggle {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+  background-color: transparent;
+  color: var(--fg);
+  transition:
+    background-color var(--dur-fast) var(--ease-out),
+    border-color var(--dur-fast) var(--ease-out),
+    color var(--dur-fast) var(--ease-out),
+    transform var(--dur-fast) var(--ease-out);
+}
+
+.navbar__theme-toggle:hover {
+  background-color: var(--fg);
+  border-color: var(--fg);
+  color: var(--bg);
+}
+
+.navbar__theme-icon {
+  position: absolute;
+  transition:
+    opacity var(--dur-base) var(--ease-out),
+    transform var(--dur-base) var(--ease-out);
+}
+
+/* Light mode default: show Moon (to switch to dark), hide Sun */
+.navbar__theme-icon--sun {
+  opacity: 0;
+  transform: rotate(-90deg) scale(0.6);
+}
+
+.navbar__theme-icon--moon {
+  opacity: 1;
+  transform: rotate(0deg) scale(1);
+}
+
+/* Dark mode: show Sun (to switch to light), hide Moon */
+[data-theme="dark"] .navbar__theme-icon--sun {
+  opacity: 1;
+  transform: rotate(0deg) scale(1);
+}
+
+[data-theme="dark"] .navbar__theme-icon--moon {
+  opacity: 0;
+  transform: rotate(90deg) scale(0.6);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .navbar__theme-icon--sun {
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+  }
+  :root:not([data-theme="light"]) .navbar__theme-icon--moon {
+    opacity: 0;
+    transform: rotate(90deg) scale(0.6);
+  }
+}
+
+.navbar__cta {
+  display: none;
+}
+
+/* ── Mobile Hamburger → X Morph ── */
+.navbar__toggle {
+  position: relative;
+  z-index: calc(var(--z-overlay) + 10);
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+  background-color: transparent;
+  color: var(--fg);
+  transition:
+    border-color var(--dur-fast) var(--ease-out),
+    background-color var(--dur-fast) var(--ease-out);
+}
+
+.navbar__toggle-bar {
+  display: block;
+  width: 16px;
+  height: 1.5px;
+  border-radius: 2px;
+  background-color: currentColor;
+  transform-origin: center;
+  transition:
+    transform var(--dur-base) var(--ease-out),
+    opacity var(--dur-fast) var(--ease-out);
+}
+
+.navbar__toggle.active {
+  color: var(--paper-fixed);
+  border-color: rgba(244, 243, 239, 0.28);
+  background-color: rgba(244, 243, 239, 0.08);
+}
+
+.navbar__toggle.active .navbar__toggle-bar:nth-child(1) {
+  transform: translate3d(0, 6.5px, 0) rotate(45deg);
+}
+
+.navbar__toggle.active .navbar__toggle-bar:nth-child(2) {
+  opacity: 0;
+  transform: scaleX(0);
+}
+
+.navbar__toggle.active .navbar__toggle-bar:nth-child(3) {
+  transform: translate3d(0, -6.5px, 0) rotate(-45deg);
+}
+
+/* ── Mobile Full-Screen Ink Overlay (circular clip-path reveal) ── */
+.navbar__mobile {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-overlay);
+  background-color: var(--ink-fixed);
+  color: var(--paper-fixed);
+  pointer-events: none;
+  visibility: hidden;
+  overflow-y: auto;
+  clip-path: circle(0% at var(--toggle-x, calc(100% - 36px)) var(--toggle-y, 38px));
+  transition:
+    clip-path var(--dur-slow) var(--ease-in-out),
+    visibility 0s linear var(--dur-slow);
+  will-change: clip-path;
+}
+
+.navbar__mobile.open {
+  pointer-events: auto;
+  visibility: visible;
+  clip-path: circle(155% at var(--toggle-x, calc(100% - 36px)) var(--toggle-y, 38px));
+  transition:
+    clip-path var(--dur-slow) var(--ease-out),
+    visibility 0s linear 0s;
+}
+
+.navbar__mobile-inner {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: calc(var(--navbar-height) + var(--space-lg)) var(--gutter) var(--space-xl);
+  gap: var(--space-xl);
+}
+
+.navbar__mobile-header {
+  border-bottom: 1px solid rgba(244, 243, 239, 0.14);
+  padding-bottom: var(--space-sm);
+}
+
+.navbar__mobile-eyebrow {
+  color: var(--graphite-light);
+}
+
+.navbar__mobile-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.navbar__mobile-link {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-md);
+  padding-block: 0.3rem;
+  color: var(--paper-fixed);
+  border-bottom: 1px solid rgba(244, 243, 239, 0.08);
+  transition: color var(--dur-fast) var(--ease-out);
+}
+
+.navbar__mobile-link:hover,
+.navbar__mobile-link:focus-visible,
+.navbar__mobile-link--active {
+  color: var(--volt);
+}
+
+.navbar__mobile-num {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: var(--tracking-mono);
+  color: var(--graphite-light);
+  min-width: 1.75rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.navbar__mobile-mask {
+  overflow: hidden;
+  display: inline-block;
+}
+
+.navbar__mobile-text {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 8vw, 4rem);
+  font-weight: var(--fw-bold);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  transform: translate3d(0, 110%, 0);
+  opacity: 0;
+  transition:
+    transform var(--dur-base) var(--ease-out),
+    opacity var(--dur-base) var(--ease-out);
+}
+
+.navbar__mobile.open .navbar__mobile-text {
+  transform: translate3d(0, 0, 0);
+  opacity: 1;
+  transition-delay: calc(140ms + var(--i, 0) * 60ms);
+  will-change: transform, opacity;
+}
+
+.navbar__mobile-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  padding-top: var(--space-md);
+}
+
+.navbar__mobile-cta .btn {
+  width: 100%;
+}
+
+.navbar__mobile-contact {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-sm) var(--space-lg);
+  padding-top: var(--space-md);
+  border-top: 1px solid rgba(244, 243, 239, 0.14);
+}
+
+.navbar__mobile-contact-link {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: var(--tracking-mono);
+  color: var(--graphite-light);
+  transition: color var(--dur-fast) var(--ease-out);
+}
+
+.navbar__mobile-contact-link:hover {
+  color: var(--volt);
+}
+
+/* ── Desktop Breakpoint ── */
+@media (min-width: 1080px) {
+  .navbar__nav-wrap {
+    display: flex;
+  }
+
+  .navbar__cta {
+    display: inline-flex;
+  }
+
+  .navbar__toggle,
+  .navbar__mobile {
+    display: none;
+  }
+}
+
+/* ── Reduced Motion Fallbacks ── */
+@media (prefers-reduced-motion: reduce) {
+  .navbar::after,
+  .navbar__inner,
+  .navbar__inner::before,
+  .navbar__indicator,
+  .navbar__theme-icon,
+  .navbar__toggle-bar {
+    transition-duration: 0.01ms !important;
+  }
+
+  .navbar__pulse-dot {
+    animation: none;
+  }
+
+  .navbar__mobile {
+    clip-path: none;
+    opacity: 0;
+    transition: opacity var(--dur-fast) linear, visibility 0s linear var(--dur-fast);
+  }
+
+  .navbar__mobile.open {
+    clip-path: none;
+    opacity: 1;
+    transition: opacity var(--dur-fast) linear, visibility 0s linear 0s;
+  }
+
+  .navbar__mobile-text {
+    transform: none;
+    opacity: 1;
+    transition: none;
+  }
+}

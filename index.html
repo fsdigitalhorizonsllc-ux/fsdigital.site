@@ -1,0 +1,1886 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <title>Smart Cable Services – Premium Tech &amp; Entertainment Products</title>
+  <meta name="description"
+    content="Shop premium streaming devices, smart TVs, remotes, wireless mice, and WiFi routers at Smart Cable Services. 60+ top-brand products with fast delivery.">
+  <meta property="og:title" content="Smart Cable Services – Premium Tech &amp; Entertainment Products">
+  <meta property="og:description"
+    content="Discover our premium product catalog — streaming boxes, smart TVs, remotes, WiFi routers and more.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="robots" content="index, follow">
+
+  <!-- Theme & Preloader Bootstrap (prevents FOUC & repeat preloader flash) -->
+  <script>
+    (function () {
+      var doc = document.documentElement;
+      try {
+        var saved = localStorage.getItem('smartcable-theme');
+        if (saved === 'dark' || saved === 'light') {
+          doc.setAttribute('data-theme', saved);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          doc.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) { }
+      try {
+        var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (reduced || sessionStorage.getItem('smartcable-preloader-seen') === '1') {
+          doc.classList.add('preloader-skip');
+        }
+      } catch (e) {
+        doc.classList.add('preloader-skip');
+      }
+    })();
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Geist+Mono:wght@400..600&family=Geist:wght@400..600&family=Instrument+Serif:ital@0;1&display=swap"
+    rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+
+  <!-- ════════════ SESSION PRELOADER ════════════ -->
+  <div class="preloader" id="preloader" role="status" aria-label="Loading Smart Cable Services">
+    <div class="preloader__center">
+      <div class="preloader__logo">
+        <img src="images/logo.svg" alt="Smart Cable Services Logo" width="64" height="64">
+      </div>
+      <span class="eyebrow preloader__tag">Smart Cable Services — Gallery</span>
+    </div>
+    <div class="preloader__bottom">
+      <span class="preloader__counter" id="preloader-counter">000</span>
+    </div>
+    <div class="preloader__bar" id="preloader-bar" aria-hidden="true"></div>
+  </div>
+
+  <!-- ════════════ NAVBAR PLACEHOLDER ════════════ -->
+  <div id="navbar-placeholder"></div>
+
+  <main>
+
+    <!-- ════════════ HERO GALLERY SHOWCASE ════════════ -->
+    <section class="hero" id="hero">
+      <div class="container hero__container">
+        <div class="hero__eyebrow eyebrow" id="hero-eyebrow">
+          <span class="hero__signal-dot" aria-hidden="true"></span>
+          <span>Premium Tech, Delivered to Your Door</span>
+        </div>
+
+        <h1 class="hero__title" id="hero-title">
+          <span class="hero__line-mask"><span class="hero__line">The Future of</span></span>
+          <span class="hero__line-mask"><span class="hero__line">Home Entertainment</span></span>
+          <span class="hero__line-mask">
+            <span class="hero__line">
+              <em class="hero__accent">
+                <span>Starts Here</span>
+                <span class="hero__highlighter" id="hero-highlighter" aria-hidden="true"></span>
+              </em>
+            </span>
+          </span>
+        </h1>
+
+        <div class="grid-12 hero__meta">
+          <div class="hero__desc-col">
+            <p class="hero__description" id="hero-description">
+              Explore 60+ premium products — streaming boxes, 4K smart TVs, intelligent remotes,
+              high-performance WiFi routers, and wireless peripherals from the world's top brands.
+            </p>
+          </div>
+
+          <div class="hero__cta-col" id="hero-cta-col">
+            <div class="hero__actions">
+              <a href="#products" class="btn btn--primary btn--lg" id="hero-cta-shop" data-magnetic data-cursor="Buy">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="8" cy="21" r="1"></circle>
+                  <circle cx="19" cy="21" r="1"></circle>
+                  <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path>
+                </svg>
+                Shop Products
+              </a>
+              <a href="#features" class="btn btn--ghost btn--lg hero__cta-ghost" id="hero-cta-learn" data-magnetic
+                data-cursor="View">
+                Why Choose Us
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </a>
+            </div>
+
+            <a href="#products" class="hero__scroll-badge" id="hero-scroll-badge"
+              aria-label="Scroll to explore and shop products" data-magnetic data-cursor="Explore">
+              <svg class="hero__scroll-ring" viewBox="0 0 120 120" width="96" height="96" aria-hidden="true">
+                <defs>
+                  <path id="hero-scroll-circle" d="M 60, 60 m -42, 0 a 42,42 0 1,1 84,0 a 42,42 0 1,1 -84,0" />
+                </defs>
+                <text class="hero__scroll-ring-text">
+                  <textPath href="#hero-scroll-circle" startOffset="0%">SCROLL · EXPLORE · SHOP · </textPath>
+                </text>
+              </svg>
+              <svg class="hero__scroll-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <path d="M12 5v14"></path>
+                <path d="m19 12-7 7-7-7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Expanding Gallery Image Window -->
+      <div class="hero__stage" id="hero-stage">
+        <div class="hero__window" id="hero-window" data-cursor="Explore">
+          <picture class="hero__picture">
+            <source media="(max-width: 767px)" srcset="images/hero-banner-mobile.png" width="750" height="900">
+            <img class="hero__img" id="hero-img" src="images/hero-banner.png"
+              alt="Smart Cable Services Home Entertainment Showcase" width="1920" height="800" fetchpriority="high">
+          </picture>
+
+          <!-- Pinned Stats Strip -->
+          <div class="hero__stats" id="hero-stats">
+            <div class="hero__stat">
+              <div class="hero__stat-value tabular-nums">
+                <span class="odometer" data-odometer="60">60</span><span class="hero__stat-suffix">+</span>
+              </div>
+              <div class="hero__stat-label">Premium Products</div>
+            </div>
+            <div class="hero__stat">
+              <div class="hero__stat-value tabular-nums">
+                <span class="odometer" data-odometer="9">9</span>
+              </div>
+              <div class="hero__stat-label">Categories</div>
+            </div>
+            <div class="hero__stat">
+              <div class="hero__stat-value">Top</div>
+              <div class="hero__stat-label">US Brands Only</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ════════════ PRODUCTS SHOWCASE (Gallery Grid + Quick View) ════════════ -->
+    <section class="products section section--paper" id="products">
+      <div class="container">
+        <div class="products__header">
+          <span class="eyebrow products__eyebrow">Product Catalog</span>
+          <h2 class="section__title products__title" data-reveal-lines>Shop <em>Premium</em> Tech</h2>
+          <p class="section__subtitle products__subtitle">Hand-picked devices from the world's leading brands. Filter by
+            category to find exactly what you need.</p>
+        </div>
+
+        <!-- Filter Tabs (Lucide 1.5px stroke, zero emojis) -->
+        <div class="filter-tabs" data-filter-group="products-grid" role="tablist" aria-label="Product categories">
+          <button type="button" class="filter-tab" data-filter="streaming" role="tab" aria-selected="false"
+            id="filter-streaming">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="15" x="2" y="7" rx="2" ry="2"></rect>
+              <polyline points="17 2 12 7 7 2"></polyline>
+            </svg>
+            <span>Streaming Boxes</span>
+            <span class="filter-tab__count tabular-nums">10</span>
+          </button>
+          <button type="button" class="filter-tab" data-filter="simple-remote" role="tab" aria-selected="false"
+            id="filter-simple-remote">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="10" height="20" x="7" y="2" rx="3"></rect>
+              <circle cx="12" cy="7" r="1"></circle>
+              <path d="M12 11v4"></path>
+              <path d="M10 13h4"></path>
+            </svg>
+            <span>Simple Remotes</span>
+            <span class="filter-tab__count tabular-nums">5</span>
+          </button>
+          <button type="button" class="filter-tab" data-filter="smart-tv" role="tab" aria-selected="false"
+            id="filter-smart-tv">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="14" x="2" y="3" rx="2"></rect>
+              <line x1="8" x2="16" y1="21" y2="21"></line>
+              <line x1="12" x2="12" y1="17" y2="21"></line>
+            </svg>
+            <span>Smart TVs</span>
+            <span class="filter-tab__count tabular-nums">8</span>
+          </button>
+          <button type="button" class="filter-tab" data-filter="smart-remote" role="tab" aria-selected="false"
+            id="filter-smart-remote">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path>
+              <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+              <line x1="12" x2="12" y1="19" y2="22"></line>
+            </svg>
+            <span>Smart Remotes</span>
+            <span class="filter-tab__count tabular-nums">9</span>
+          </button>
+          <button type="button" class="filter-tab" data-filter="mouse" role="tab" aria-selected="false"
+            id="filter-mouse">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="6" y="3" width="12" height="18" rx="6"></rect>
+              <path d="M12 7v4"></path>
+            </svg>
+            <span>Wireless Mice</span>
+            <span class="filter-tab__count tabular-nums">8</span>
+          </button>
+          <button type="button" class="filter-tab" data-filter="router" role="tab" aria-selected="false"
+            id="filter-router">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 20h.01"></path>
+              <path d="M2 8.82a15 15 0 0 1 20 0"></path>
+              <path d="M5 12.859a10 10 0 0 1 14 0"></path>
+              <path d="M8.5 16.429a5 5 0 0 1 7 0"></path>
+            </svg>
+            <span>WiFi Routers</span>
+            <span class="filter-tab__count tabular-nums">7</span>
+          </button>
+          <button type="button" class="filter-tab" data-filter="tv-mount" role="tab" aria-selected="false"
+            id="filter-tv-mount">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 7V4h16v3"></path>
+              <path d="M9 20h6"></path>
+              <path d="M12 4v16"></path>
+            </svg>
+            <span>TV Mounts</span>
+            <span class="filter-tab__count tabular-nums">2</span>
+          </button>
+          <button type="button" class="filter-tab" data-filter="soundbar" role="tab" aria-selected="false"
+            id="filter-soundbar">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+              <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+              <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+            </svg>
+            <span>Sound Bars</span>
+            <span class="filter-tab__count tabular-nums">3</span>
+          </button>
+          <button type="button" class="filter-tab" data-filter="cable-accessory" role="tab" aria-selected="false"
+            id="filter-cable-accessory">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22v-5"></path>
+              <path d="M9 8V2"></path>
+              <path d="M15 8V2"></path>
+              <path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"></path>
+            </svg>
+            <span>Cable Accessories</span>
+            <span class="filter-tab__count tabular-nums">9</span>
+          </button>
+          <button type="button" class="filter-tab filter-tab--active" data-filter="all" role="tab" aria-selected="true"
+            id="filter-all">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="7" height="7" x="3" y="3" rx="1"></rect>
+              <rect width="7" height="7" x="14" y="3" rx="1"></rect>
+              <rect width="7" height="7" x="14" y="14" rx="1"></rect>
+              <rect width="7" height="7" x="3" y="14" rx="1"></rect>
+            </svg>
+            <span>All Products</span>
+            <span class="filter-tab__count tabular-nums">61</span>
+          </button>
+        </div>
+
+        <!-- Search, Sort & Live Result Count Toolbar -->
+        <div class="products__toolbar">
+          <div class="products__search">
+            <svg class="products__search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+              aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input type="search" class="products__search-input" id="product-search"
+              placeholder="Search 61 devices or brands..." aria-label="Search products">
+          </div>
+          <div class="products__toolbar-right">
+            <span class="eyebrow products__count tabular-nums" id="products-count" aria-live="polite">Showing 61 of 61
+              products</span>
+            <label for="product-sort" class="visually-hidden">Sort products</label>
+            <select class="products__sort" id="product-sort" aria-label="Sort products">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Name: A to Z</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products__grid" id="products-grid">
+
+          <!-- ── Category 1: Cable Boxes & Streaming Devices ── -->
+
+          <div class="product-card animate-on-scroll" data-category="streaming" id="prod-apple-tv">
+            <span class="product-card__cat-tag">Streaming</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img"
+                src="https://www.apple.com/v/apple-tv-4k/am/images/overview/hero/hero_tv_remote__da02803g5doy_large.png"
+                alt="Apple TV 4K (128GB)" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Apple</div>
+              <div class="product-card__name">Apple TV 4K (128GB)</div>
+              <div class="product-card__price">$149.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-apple-tv">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="streaming" id="prod-roku-ultra">
+            <span class="product-card__cat-tag">Streaming</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img"
+                src="https://images.contentstack.io/v3/assets/blt50354f32a8eecd28/blt88d3bd9595114282/67609059117e7e65ca46c8a6/ultra-pdp-carousel_cnn-badge_780x600.png?branch=production"
+                alt="Roku Ultra 4K Streaming Box" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Roku</div>
+              <div class="product-card__name">Roku Ultra 4K Streaming Box</div>
+              <div class="product-card__price">$99.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-roku-ultra">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="streaming" id="prod-fire-cube">
+            <span class="product-card__cat-tag">Streaming</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img"
+                src="https://m.media-amazon.com/images/I/61LVxM1exDL._AC_SL1000_.jpg"
+                alt="Amazon Fire TV Cube (3rd Gen)" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Amazon</div>
+              <div class="product-card__name">Amazon Fire TV Cube (3rd Gen)</div>
+              <div class="product-card__price">$139.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-fire-cube">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="streaming" id="prod-nvidia-shield">
+            <span class="product-card__cat-tag">Streaming</span>
+            <div class="product-card__image-wrap">
+              <img src="https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6370/6370425_sd.jpg"
+                alt="NVIDIA Shield TV Pro" class="product-card__img product-img" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">NVIDIA</div>
+              <div class="product-card__name">NVIDIA Shield TV Pro</div>
+              <div class="product-card__price">$199.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-nvidia-shield">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="streaming" id="prod-chromecast">
+            <span class="product-card__cat-tag">Streaming</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img"
+                src="https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6370/6370425_sd.jpg"
+                alt="Chromecast with Google TV (4K)" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Google</div>
+              <div class="product-card__name">Chromecast with Google TV (4K)</div>
+              <div class="product-card__price">$49.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-chromecast">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="streaming" id="prod-xiaomi-mibox">
+            <span class="product-card__cat-tag">Streaming</span>
+            <div class="product-card__image-wrap">
+              <img src="https://i01.appmifile.com/v1/MI_18455B3E4DA706226CF7535A58E875F0267/pms_1681282654.56587528.png"
+                alt="Xiaomi Mi Box S 4K" class="product-card__img product-img" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Xiaomi</div>
+              <div class="product-card__name">Xiaomi Mi Box S 4K</div>
+              <div class="product-card__price">$59.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-xiaomi-mibox">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="streaming" id="prod-tivo-stream">
+            <span class="product-card__cat-tag">Streaming</span>
+            <div class="product-card__image-wrap">
+              <img src="https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6470/6470822_sd.jpg"
+                alt="TiVo Stream 4K" class="product-card__img product-img" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">TiVo</div>
+              <div class="product-card__name">TiVo Stream 4K</div>
+              <div class="product-card__price">$39.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-tivo-stream">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="streaming" id="prod-onn-google">
+            <span class="product-card__cat-tag">Streaming</span>
+            <div class="product-card__image-wrap">
+              <img
+                src="https://i5.walmartimages.com/seo/onn-Google-TV-4K-Streaming-Box-New-2023-4K-UHD-Resolution_b88ec6f0-e014-4071-a66c-6d6050079e72.b04e9223fea65d1167ff334cc467847a.png?odnHeight=768&odnWidth=768&odnBg=FFFFFF"
+                alt="Onn. Google TV 4K Streaming Box" class="product-card__img product-img" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Onn.</div>
+              <div class="product-card__name">Onn. Google TV 4K Streaming Box</div>
+              <div class="product-card__price">$19.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-onn-google">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="streaming" id="prod-formuler-z11">
+            <span class="product-card__cat-tag">Streaming</span>
+            <div class="product-card__image-wrap">
+              <img src="https://static.wixstatic.com/media/82c044_bc2cf429001e405b9545fcbe23c8a150~mv2.jpg"
+                alt="Formuler Z11 Pro Max" class="product-card__img product-img" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Formuler</div>
+              <div class="product-card__name">Formuler Z11 Pro Max</div>
+              <div class="product-card__price">$159.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-formuler-z11">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="streaming" id="prod-roku-express">
+            <span class="product-card__cat-tag">Streaming</span>
+            <div class="product-card__image-wrap">
+              <img
+                src="https://i5.walmartimages.com/seo/Roku-Express-4K-Streaming-Player-HD-4K-HDR-with-Roku-Voice-Remote-with-TV-Controls_7eb811ad-e3ad-48d0-8179-253553bc6cd2.57215fc97b572ca619839e9017ae0ec7.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF"
+                alt="Roku Express 4K+" class="product-card__img product-img" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Roku</div>
+              <div class="product-card__name">Roku Express 4K+</div>
+              <div class="product-card__price">$39.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-roku-express">Buy Now</a>
+            </div>
+          </div>
+
+          <!-- ── Category 2: Simple TV Remotes ── -->
+
+          <div class="product-card animate-on-scroll" data-category="simple-remote" id="prod-ge-remote">
+            <span class="product-card__cat-tag">Remote</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img"
+                src="https://i5.walmartimages.com/seo/Roku-Express-4K-Streaming-Player-HD-4K-HDR-with-Roku-Voice-Remote-with-TV-Controls_7eb811ad-e3ad-48d0-8179-253553bc6cd2.57215fc97b572ca619839e9017ae0ec7.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF"
+                alt="GE 4-Device Universal Remote" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">GE</div>
+              <div class="product-card__name">GE 4-Device Universal Remote</div>
+              <div class="product-card__price">$14.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-ge-remote">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="simple-remote" id="prod-rca-remote">
+            <span class="product-card__cat-tag">Remote</span>
+            <div class="product-card__image-wrap">
+              <img src="https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6537/6537924_sd.jpg"
+                alt="RCA 3-Device Basic TV Remote" class="product-card__img product-img" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">RCA</div>
+              <div class="product-card__name">RCA 3-Device Basic TV Remote</div>
+              <div class="product-card__price">$9.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-rca-remote">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="simple-remote" id="prod-ofa-contour">
+            <span class="product-card__cat-tag">Remote</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img"
+                src="https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6537/6537924_sd.jpg"
+                alt="One For All Contour Universal" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">One For All</div>
+              <div class="product-card__name">One For All Contour Universal</div>
+              <div class="product-card__price">$12.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-ofa-contour">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="simple-remote" id="prod-philips-remote">
+            <span class="product-card__cat-tag">Remote</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img"
+                src="https://images.philips.com/is/image/philipsconsumer/574f5169eb6d47e29a7ab0bf004c02c0?$png$&wid=410&hei=410&fit=constrain"
+                alt="Philips 4-Device Universal Remote" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Philips</div>
+              <div class="product-card__name">Philips 4-Device Universal Remote</div>
+              <div class="product-card__price">$11.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-philips-remote">Buy Now</a>
+            </div>
+          </div>
+
+
+
+
+
+
+          <div class="product-card animate-on-scroll" data-category="simple-remote" id="prod-panasonic-remote">
+            <span class="product-card__cat-tag">Remote</span>
+            <div class="product-card__image-wrap">
+              <img src="https://pisces.bbystatic.com/image2/BestBuy_US/images/products/1272/12720143_sd.jpg"
+                alt="Panasonic N2QAYB Universal" class="product-card__img product-img" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Panasonic</div>
+              <div class="product-card__name">Panasonic N2QAYB Universal</div>
+              <div class="product-card__price">$15.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-panasonic-remote">Buy Now</a>
+            </div>
+          </div>
+
+          <!-- ── Category 3: Smart LED TVs ── -->
+
+
+          <div class="product-card animate-on-scroll" data-category="smart-tv" id="prod-lg-uq75">
+            <span class="product-card__cat-tag">Smart TV</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img"
+                src="https://media.us.lg.com/transform/ecomm-PDPGallery-1100x730/3686c3dd-908d-4c6c-80ca-52ad21df07ac/md08003211-DZ-01-jpg"
+                alt="LG 55" UQ75 Series LED 4K" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">LG</div>
+              <div class="product-card__name">LG 55" UQ75 Series LED 4K</div>
+              <div class="product-card__price">$379.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-lg-uq75">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="smart-tv" id="prod-sony-x90k">
+            <span class="product-card__cat-tag">Smart TV</span>
+            <div class="product-card__image-wrap">
+              <img src="https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6499/6499804_sd.jpg"
+                alt="Sony 55" BRAVIA XR X90K 4K HDR" class="product-card__img product-img" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Sony</div>
+              <div class="product-card__name">Sony 55" BRAVIA XR X90K 4K HDR</div>
+              <div class="product-card__price">$899.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-sony-x90k">Buy Now</a>
+            </div>
+          </div>
+
+
+          <div class="product-card animate-on-scroll" data-category="smart-tv" id="prod-hisense-u8h">
+            <span class="product-card__cat-tag">Smart TV</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img"
+                src="https://static.wixstatic.com/media/af1c57_811b70258b1541a7a0238b734827da0e~mv2.png/v1/fill/w_507,h_358,al_c,lg_1,q_85,enc_avif,quality_auto/file.png"
+                alt="Hisense 55" U8H Quantum 4K ULED" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Hisense</div>
+              <div class="product-card__name">Hisense 55" U8H Quantum 4K ULED</div>
+              <div class="product-card__price">$649.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-hisense-u8h">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="smart-tv" id="prod-vizio-mseries">
+            <span class="product-card__cat-tag">Smart TV</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img"
+                src="https://www.vizio.com/content/dam/vizio/us/en/images/product/2021/tv/m-series/m50q7-j01/gallery/2022_MQ7-Series_M50Q7-J01_Front_OS.jpg/_jcr_content/renditions/cq5dam.web.640.480.png"
+                alt="Vizio 50" M-Series Quantum 4K" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Vizio</div>
+              <div class="product-card__name">Vizio 50" M-Series Quantum 4K</div>
+              <div class="product-card__price">$399.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-vizio-mseries">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="smart-tv" id="prod-panasonic-lz2000">
+            <span class="product-card__cat-tag">Smart TV</span>
+            <div class="product-card__image-wrap">
+              <img src="https://sk.panasonic.com/wp-content/uploads/2022/10/TX-65LZ2000E_001.jpg" alt="Panasonic 65"
+                LZ2000 OLED" class="product-card__img product-img" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Panasonic</div>
+              <div class="product-card__name">Panasonic 65" LZ2000 OLED</div>
+              <div class="product-card__price">$2,199.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-panasonic-lz2000">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="smart-tv" id="prod-philips-oled907">
+            <span class="product-card__cat-tag">Smart TV</span>
+            <div class="product-card__image-wrap">
+              <img src="https://images.philips.com/is/image/PhilipsConsumer/55OLED907_12-IMS-en_US?wid=800"
+                alt="Philips 55" OLED+907" class="product-card__img product-img" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Philips</div>
+              <div class="product-card__name">Philips 55" OLED+907</div>
+              <div class="product-card__price">$1,499.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-philips-oled907">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="smart-tv" id="prod-toshiba-c350">
+            <span class="product-card__cat-tag">Smart TV</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img"
+                src="https://images.philips.com/is/image/PhilipsConsumer/55OLED907_12-IMS-en_US?wid=800"
+                alt="Toshiba 50" C350 Series LED 4K" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Toshiba</div>
+              <div class="product-card__name">Toshiba 50" C350 Series LED 4K</div>
+              <div class="product-card__price">$289.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-toshiba-c350">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="smart-tv" id="prod-insignia-f30">
+            <span class="product-card__cat-tag">Smart TV</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img"
+                src="https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6448/6448758_sd.jpg"
+                alt="Insignia 43" Class F30 Series LED 4K" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Insignia</div>
+              <div class="product-card__name">Insignia 43" Class F30 Series LED 4K</div>
+              <div class="product-card__price">$199.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-insignia-f30">Buy Now</a>
+            </div>
+          </div>
+
+          <!-- ── Category 4: Smart TV Remotes ── -->
+
+
+          <div class="product-card animate-on-scroll" data-category="smart-remote" id="prod-sofabaton-x1">
+            <span class="product-card__cat-tag">Smart Remote</span>
+            <div class="product-card__image-wrap">
+              <img src="https://www.sofabaton.com/wp-content/uploads/2023/10/sofabaton-x1-universal-remote-control.png"
+                alt="SofaBaton X1 Universal Remote with Hub" class="product-card__img product-img" width="400"
+                height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">SofaBaton</div>
+              <div class="product-card__name">SofaBaton X1 Universal Remote with Hub</div>
+              <div class="product-card__price">$189.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-sofabaton-x1">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="smart-remote" id="prod-apple-siri">
+            <span class="product-card__cat-tag">Smart Remote</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img"
+                src="https://www.sofabaton.com/wp-content/uploads/2023/10/sofabaton-x1-universal-remote-control.png"
+                alt="Apple Siri Remote (USB-C)" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Apple</div>
+              <div class="product-card__name">Apple Siri Remote (USB-C)</div>
+              <div class="product-card__price">$59.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-apple-siri">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="smart-remote" id="prod-roku-voice-pro">
+            <span class="product-card__cat-tag">Smart Remote</span>
+            <div class="product-card__image-wrap">
+              <img
+                src="https://i5.walmartimages.com/seo/Roku-Voice-Remote-Pro-2nd-Ed-Rechargeable-TV-Remote-Control-Hands-free-Voice-Controls-Backlit-Buttons-Lost-Remote-Finder-Replacement-Remote-Compatibl_9776b215-7136-477f-84ad-c03cbb06a897.d761f877965a426f16ecdfb80febe716.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF"
+                alt="Roku Voice Remote Pro" class="product-card__img product-img" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Roku</div>
+              <div class="product-card__name">Roku Voice Remote Pro</div>
+              <div class="product-card__price">$29.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-roku-voice-pro">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="smart-remote" id="prod-alexa-voice">
+            <span class="product-card__cat-tag">Smart Remote</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img"
+                src="https://i5.walmartimages.com/seo/Roku-Voice-Remote-Pro-2nd-Ed-Rechargeable-TV-Remote-Control-Hands-free-Voice-Controls-Backlit-Buttons-Lost-Remote-Finder-Replacement-Remote-Compatibl_9776b215-7136-477f-84ad-c03cbb06a897.d761f877965a426f16ecdfb80febe716.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF"
+                alt="Amazon Alexa Voice Remote Pro" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Amazon</div>
+              <div class="product-card__name">Amazon Alexa Voice Remote Pro</div>
+              <div class="product-card__price">$34.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-alexa-voice">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="smart-remote" id="prod-broadlink-rm4">
+            <span class="product-card__cat-tag">Smart Remote</span>
+            <div class="product-card__image-wrap">
+              <img src="https://m.media-amazon.com/images/I/51t7+8NmPXL.jpg" alt="BroadLink RM4 Pro Smart Remote"
+                class="product-card__img product-img" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">BroadLink</div>
+              <div class="product-card__name">BroadLink RM4 Pro Smart Remote</div>
+              <div class="product-card__price">$44.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-broadlink-rm4">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="smart-remote" id="prod-switchbot-remote">
+            <span class="product-card__cat-tag">Smart Remote</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img" src="https://m.media-amazon.com/images/I/51t7+8NmPXL.jpg"
+                alt="SwitchBot Smart Universal Remote" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">SwitchBot</div>
+              <div class="product-card__name">SwitchBot Smart Universal Remote</div>
+              <div class="product-card__price">$59.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-switchbot-remote">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="smart-remote" id="prod-ofa-smart8">
+            <span class="product-card__cat-tag">Smart Remote</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img"
+                src="https://www.oneforall.com/sites/default/files/styles/header_inner_image/public/2018-10/URC-7880.png"
+                alt="One For All Smart Control 8" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">One For All</div>
+              <div class="product-card__name">One For All Smart Control 8</div>
+              <div class="product-card__price">$39.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-ofa-smart8">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="smart-remote" id="prod-caavo">
+            <span class="product-card__cat-tag">Smart Remote</span>
+            <div class="product-card__image-wrap">
+              <img src="https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6302/6302877_sd.jpg"
+                alt="Caavo Control Center" class="product-card__img product-img" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Caavo</div>
+              <div class="product-card__name">Caavo Control Center</div>
+              <div class="product-card__price">$99.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-caavo">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="smart-remote" id="prod-auvi-g9pro">
+            <span class="product-card__cat-tag">Smart Remote</span>
+            <div class="product-card__image-wrap">
+              <img
+                src="https://m.media-amazon.com/images/S/aplus-media/sc/fd2ff7ad-0914-410b-8dea-7d98dea80a4d.__CR0,0,300,400_PT0_SX300_V1___.jpg"
+                alt="AuviPal G9 Pro Voice Remote" class="product-card__img product-img" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">AuviPal</div>
+              <div class="product-card__name">AuviPal G9 Pro Voice Remote</div>
+              <div class="product-card__price">$24.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-auvi-g9pro">Buy Now</a>
+            </div>
+          </div>
+
+          <!-- ── Category 5: Wireless Mice ── -->
+
+
+          <div class="product-card animate-on-scroll" data-category="mouse" id="prod-razer-proclick">
+            <span class="product-card__cat-tag">Wireless Mouse</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img"
+                src="https://assets2.razerzone.com/images/pnx.assets/c9f7763cdb2c4315862d77374302ede3/razer-pro-click-mini-2021-ogimg_1200x630.png"
+                alt="Razer Pro Click Mini Ergonomic" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Razer</div>
+              <div class="product-card__name">Razer Pro Click Mini Ergonomic</div>
+              <div class="product-card__price">$79.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-razer-proclick">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="mouse" id="prod-anker-ergo">
+            <span class="product-card__cat-tag">Wireless Mouse</span>
+            <div class="product-card__image-wrap">
+              <img
+                src="https://i5.walmartimages.com/seo/Anker-Ergonomic-Optical-USB-Wired-Vertical-Mouse-1000-1600-DPI-5-Buttons-CE100_f2b61ebd-bcec-4221-be27-e8b3924223cb.ea435d7f385ebeb358baf83b3f18c699.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF"
+                alt="Anker Ergonomic Optical" class="product-card__img product-img" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Anker</div>
+              <div class="product-card__name">Anker Ergonomic Optical</div>
+              <div class="product-card__price">$24.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-anker-ergo">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="mouse" id="prod-microsoft-surface">
+            <span class="product-card__cat-tag">Wireless Mouse</span>
+            <div class="product-card__image-wrap">
+              <img
+                src="https://i5.walmartimages.com/seo/Microsoft-Surface-Precision-Mouse-Bluetooth-4-0-Gray_bca159f7-cb2b-497a-820d-a0740895ca66.997e325539a4bc1c4a570047aff8271b.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF"
+                alt="Microsoft Surface Precision Mouse" class="product-card__img product-img" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Microsoft</div>
+              <div class="product-card__name">Microsoft Surface Precision Mouse</div>
+              <div class="product-card__price">$89.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-microsoft-surface">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="mouse" id="prod-apple-magic">
+            <span class="product-card__cat-tag">Wireless Mouse</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img"
+                src="https://i5.walmartimages.com/seo/Microsoft-Surface-Precision-Mouse-Bluetooth-4-0-Gray_bca159f7-cb2b-497a-820d-a0740895ca66.997e325539a4bc1c4a570047aff8271b.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF"
+                alt="Apple Magic Mouse" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Apple</div>
+              <div class="product-card__name">Apple Magic Mouse</div>
+              <div class="product-card__price">$79.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-apple-magic">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="mouse" id="prod-corsair-darkcore">
+            <span class="product-card__cat-tag">Wireless Mouse</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img"
+                src="https://assets.corsair.com/image/upload/c_pad,q_85,h_1100,w_1100,f_auto/products/Gaming-Mice/CH-9315411-NA/Gallery/DARK_CORE_RGB_PRO_01.webp"
+                alt="Corsair Dark Core RGB Pro" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Corsair</div>
+              <div class="product-card__name">Corsair Dark Core RGB Pro</div>
+              <div class="product-card__price">$89.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-corsair-darkcore">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="mouse" id="prod-steelseries-aerox">
+            <span class="product-card__cat-tag">Wireless Mouse</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img"
+                src="https://images.ctfassets.net/hmm5mo4qf4mf/5HgkBzBn6smRlx1iRVmxgU/b73afd509ada7a986e28df9774ff608c/aerox_3_wl_black_img_buy_01.png__1920x1080_crop-fit_optimize_subsampling-2-3637.png"
+                alt="SteelSeries Aerox 3 Wireless" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">SteelSeries</div>
+              <div class="product-card__name">SteelSeries Aerox 3 Wireless</div>
+              <div class="product-card__price">$99.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-steelseries-aerox">Buy Now</a>
+            </div>
+          </div>
+
+
+          <div class="product-card animate-on-scroll" data-category="mouse" id="prod-dell-ms7421w">
+            <span class="product-card__cat-tag">Wireless Mouse</span>
+            <div class="product-card__image-wrap">
+              <img
+                src="https://i.dell.com/is/image/DellContent//content/dam/ss2/product-images/peripherals/input-devices/dell/mouse/ms7421w/general/ms7421w_pkg_01.jpg?fmt=jpg&wid=800&hei=600"
+                alt="Dell Premier Rechargeable (MS7421W)" class="product-card__img product-img" width="400"
+                height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Dell</div>
+              <div class="product-card__name">Dell Premier Rechargeable (MS7421W)</div>
+              <div class="product-card__price">$69.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-dell-ms7421w">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="mouse" id="prod-lenovo-go">
+            <span class="product-card__cat-tag">Wireless Mouse</span>
+            <div class="product-card__image-wrap">
+              <img src="https://pisces.bbystatic.com/image2/BestBuy_US/images/products/1123/11235092_sd.jpg"
+                alt="Lenovo Go Wireless Multi-Device" class="product-card__img product-img" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Lenovo</div>
+              <div class="product-card__name">Lenovo Go Wireless Multi-Device</div>
+              <div class="product-card__price">$49.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-lenovo-go">Buy Now</a>
+            </div>
+          </div>
+
+          <!-- ── Category 6: WiFi Routers ── -->
+
+
+
+
+          <div class="product-card animate-on-scroll" data-category="router" id="prod-linksys-hydra">
+            <span class="product-card__cat-tag">WiFi Router</span>
+            <div class="product-card__image-wrap">
+              <img src="https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6494/6494020_sd.jpg"
+                alt="Linksys Hydra Pro 6" class="product-card__img product-img" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Linksys</div>
+              <div class="product-card__name">Linksys Hydra Pro 6</div>
+              <div class="product-card__price">$149.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-linksys-hydra">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="router" id="prod-eero-pro6e">
+            <span class="product-card__cat-tag">WiFi Router</span>
+            <div class="product-card__image-wrap">
+              <img src="https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6495/6495915_sd.jpg"
+                alt="Eero Pro 6E Mesh Router" class="product-card__img product-img" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Amazon Eero</div>
+              <div class="product-card__name">Eero Pro 6E Mesh Router</div>
+              <div class="product-card__price">$299.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-eero-pro6e">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="router" id="prod-google-nest-wifi">
+            <span class="product-card__cat-tag">WiFi Router</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img"
+                src="https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6495/6495915_sd.jpg"
+                alt="Google Nest WiFi Pro" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Google</div>
+              <div class="product-card__name">Google Nest WiFi Pro</div>
+              <div class="product-card__price">$199.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-google-nest-wifi">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="router" id="prod-amplifi-alien">
+            <span class="product-card__cat-tag">WiFi Router</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img"
+                src="https://help.amplifi.com/hc/article_attachments/360050810474/afi-alien-ds-thumbnail.png"
+                alt="AmpliFi Alien WiFi 6" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">AmpliFi</div>
+              <div class="product-card__name">AmpliFi Alien WiFi 6</div>
+              <div class="product-card__price">$379.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-amplifi-alien">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="router" id="prod-synology-rt6600">
+            <span class="product-card__cat-tag">WiFi Router</span>
+            <div class="product-card__image-wrap">
+              <img src="https://www.synology.com/img/products/detail/RT6600ax/img_og_image.jpg" alt="Synology RT6600ax"
+                class="product-card__img product-img" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Synology</div>
+              <div class="product-card__name">Synology RT6600ax</div>
+              <div class="product-card__price">$299.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-synology-rt6600">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="router" id="prod-dlink-ax5400">
+            <span class="product-card__cat-tag">WiFi Router</span>
+            <div class="product-card__image-wrap">
+              <img src="https://aphnetworks.com/article_images/reviews/d-link-dir-x5460/004.jpg" alt="D-Link EXO AX5400"
+                class="product-card__img product-img" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">D-Link</div>
+              <div class="product-card__name">D-Link EXO AX5400</div>
+              <div class="product-card__price">$179.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-dlink-ax5400">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="router" id="prod-reyee-e5">
+            <span class="product-card__cat-tag">WiFi Router</span>
+            <div class="product-card__image-wrap">
+              <img src="https://eo-sgp-cos.ruijie.com/FU/Upload/Product/2022/6-15/202261539583467.jpg"
+                alt="Reyee RG-E5 WiFi 6 Router" class="product-card__img product-img" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Reyee</div>
+              <div class="product-card__name">Reyee RG-E5 WiFi 6 Router</div>
+              <div class="product-card__price">$129.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-reyee-e5">Buy Now</a>
+            </div>
+          </div>
+
+          <!-- ── TV Wall Mounts ── -->
+
+          <div class="product-card animate-on-scroll" data-category="tv-mount" id="prod-tv-mount-tilt">
+            <span class="product-card__cat-tag">TV Mount</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img" src="images/products/prod-tv-mount-tilt.jpg"
+                alt="Tilting TV Wall Mount 32-75 inch" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">MOUNTUP</div>
+              <div class="product-card__name">Tilting TV Wall Mount 32–75"</div>
+              <div class="product-card__price">$29.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-tv-mount-tilt">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="tv-mount" id="prod-tv-mount-heavy">
+            <span class="product-card__cat-tag">TV Mount</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img" src="images/products/prod-tv-mount-heavy.jpg"
+                alt="Heavy Duty Tilting TV Wall Mount" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">PERLESMITH</div>
+              <div class="product-card__name">Heavy Duty Tilting TV Mount 37–90"</div>
+              <div class="product-card__price">$39.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-tv-mount-heavy">Buy Now</a>
+            </div>
+          </div>
+
+          <!-- ── Sound Bars ── -->
+
+          <div class="product-card animate-on-scroll" data-category="soundbar" id="prod-jierben-soundbar">
+            <span class="product-card__cat-tag">Sound Bar</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img" src="images/products/prod-jierben-soundbar.jpg"
+                alt="Jierben Sound Bar for Smart TV" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Jierben</div>
+              <div class="product-card__name">Jierben Sound Bar Bluetooth 5.4 HDMI-ARC</div>
+              <div class="product-card__price">$49.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-jierben-soundbar">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="soundbar" id="prod-cowin-soundbar">
+            <span class="product-card__cat-tag">Sound Bar</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img" src="images/products/prod-cowin-soundbar.jpg"
+                alt="Cowin Sound Bar with Subwoofer 110W" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Cowin</div>
+              <div class="product-card__name">Cowin 110W Sound Bar with Subwoofer</div>
+              <div class="product-card__price">$79.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-cowin-soundbar">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="soundbar" id="prod-soundbar-50w">
+            <span class="product-card__cat-tag">Sound Bar</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img" src="images/products/prod-soundbar-50w.jpg"
+                alt="Bluetooth Sound Bar 50W 4 Drivers" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Wohome</div>
+              <div class="product-card__name">Bluetooth Sound Bar 50W Arc/Optical</div>
+              <div class="product-card__price">$59.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-soundbar-50w">Buy Now</a>
+            </div>
+          </div>
+
+          <!-- ── Cable Accessories ── -->
+
+          <div class="product-card animate-on-scroll" data-category="cable-accessory" id="prod-monster-hdmi-8k">
+            <span class="product-card__cat-tag">HDMI Cable</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img" src="images/products/prod-monster-hdmi-8k.jpg"
+                alt="Monster 8K HDMI Cable 4ft" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Monster</div>
+              <div class="product-card__name">Monster LightSpeed48 8K HDMI Cable 4ft</div>
+              <div class="product-card__price">$19.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-monster-hdmi-8k">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="cable-accessory" id="prod-jorenca-hdmi-15ft">
+            <span class="product-card__cat-tag">HDMI Cable</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img" src="images/products/prod-jorenca-hdmi-15ft.jpg"
+                alt="Jorenca 15ft 8K HDMI Cable" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">Jorenca</div>
+              <div class="product-card__name">Jorenca 15ft 8K HDMI 2.1 Cable</div>
+              <div class="product-card__price">$14.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-jorenca-hdmi-15ft">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="cable-accessory" id="prod-rg6-coax-100ft">
+            <span class="product-card__cat-tag">Coax Cable</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img" src="images/products/prod-rg6-coax-100ft.jpg"
+                alt="RG6 Coaxial Cable 100ft White" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">JSAUX</div>
+              <div class="product-card__name">RG6 Coaxial Cable Triple Shielded 100ft</div>
+              <div class="product-card__price">$24.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-rg6-coax-100ft">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="cable-accessory" id="prod-fospower-coax">
+            <span class="product-card__cat-tag">Audio Cable</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img" src="images/products/prod-fospower-coax.jpg"
+                alt="FosPower Digital Audio Coaxial Cable 10ft" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">FosPower</div>
+              <div class="product-card__name">FosPower Digital Audio Coaxial Cable 10ft</div>
+              <div class="product-card__price">$12.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-fospower-coax">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="cable-accessory" id="prod-coax-adapters-40pcs">
+            <span class="product-card__cat-tag">Coax Adapter</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img" src="images/products/prod-coax-adapters-40pcs.jpg"
+                alt="40Pcs Coax Cable Twist-On Adapters" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">ANCOMM</div>
+              <div class="product-card__name">40Pcs Coax Twist-On Adapters M/F</div>
+              <div class="product-card__price">$9.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-coax-adapters-40pcs">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="cable-accessory" id="prod-uhf-connector">
+            <span class="product-card__cat-tag">RF Connector</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img" src="images/products/prod-uhf-connector.jpg"
+                alt="ANXPTIME UHF T-Type RF Coaxial Connector" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">ANXPTIME</div>
+              <div class="product-card__name">UHF T-Type Male to 2x Female RF Connector</div>
+              <div class="product-card__price">$7.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-uhf-connector">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="cable-accessory" id="prod-onelinkmore-coax">
+            <span class="product-card__cat-tag">Coax Adapter</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img" src="images/products/prod-onelinkmore-coax.jpg"
+                alt="ONELINKMORE F-F Coax Extension Adapter" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">ONELINKMORE</div>
+              <div class="product-card__name">F-F Coax Extension Adapter RG6 2-Pack</div>
+              <div class="product-card__price">$6.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-onelinkmore-coax">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="cable-accessory" id="prod-cable-mgmt-white">
+            <span class="product-card__cat-tag">Cable Management</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img" src="images/products/prod-cable-mgmt-white.jpg"
+                alt="LazySpin Cable Management Tray White 62.8in" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">LazySpin</div>
+              <div class="product-card__name">Cable Management Under Desk 62.8" White</div>
+              <div class="product-card__price">$18.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-cable-mgmt-white">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card animate-on-scroll" data-category="cable-accessory" id="prod-cable-mgmt-black">
+            <span class="product-card__cat-tag">Cable Management</span>
+            <div class="product-card__image-wrap">
+              <img class="product-card__img product-img" src="images/products/prod-cable-mgmt-black.jpg"
+                alt="LazySpin Cable Management Tray Black 62.8in" loading="lazy" width="400" height="400">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__brand">LazySpin</div>
+              <div class="product-card__name">Cable Management Under Desk 62.8" Black</div>
+              <div class="product-card__price">$18.99</div>
+              <a href="#contact" class="product-card__btn" id="buy-cable-mgmt-black">Buy Now</a>
+            </div>
+          </div>
+
+        </div><!-- /products__grid -->
+      </div>
+
+      <!-- Accessible Quick View Slide-Over Sheet -->
+      <div class="quick-view" id="quick-view-sheet" role="dialog" aria-modal="true" aria-labelledby="qv-title" hidden>
+        <div class="quick-view__backdrop" id="qv-backdrop"></div>
+        <div class="quick-view__panel">
+          <div class="quick-view__top">
+            <span class="eyebrow" id="qv-cat">Category</span>
+            <button type="button" class="quick-view__close" id="qv-close" aria-label="Close product quick view">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 6 6 18"></path>
+                <path d="m6 6 12 12"></path>
+              </svg>
+            </button>
+          </div>
+          <div class="quick-view__stage">
+            <img class="quick-view__img" id="qv-img" src="" alt="" width="400" height="400">
+          </div>
+          <div class="quick-view__body">
+            <span class="eyebrow quick-view__brand" id="qv-brand">Brand</span>
+            <h3 class="quick-view__title" id="qv-title">Product</h3>
+            <div class="quick-view__price tabular-nums" id="qv-price">$0.00</div>
+            <p class="quick-view__note">Ships in 2–3 business days with free delivery on orders over $50 and 30-day
+              hassle-free returns.</p>
+            <button type="button" class="btn btn--primary btn--lg u-w-full" id="qv-buy-btn" data-magnetic
+              data-cursor="Buy">
+              Buy Now
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ════════════ BRANDS SHOWCASE (Dual Velocity Marquee) ════════════ -->
+    <section class="channels section section--ink" id="brands">
+      <div class="container">
+        <div class="brands__header">
+          <span class="eyebrow brands__eyebrow">Partners &amp; Brands</span>
+          <h2 class="brands__title" data-reveal-lines><em>World-Class</em> Brands</h2>
+          <p class="brands__subtitle">We carry products from the most trusted names in technology and entertainment.</p>
+        </div>
+      </div>
+
+      <div class="brands__stage">
+        <div class="brands__row" data-marquee-row>
+          <div class="channels__marquee" data-marquee-dir="-1">
+            <span class="brand-item"><span class="channel-logo" data-cursor="Brand">Apple</span><span class="brand-sep"
+                aria-hidden="true">✦</span></span>
+            <span class="brand-item"><span class="channel-logo" data-cursor="Brand">Samsung</span><span
+                class="brand-sep" aria-hidden="true">✦</span></span>
+            <span class="brand-item"><span class="channel-logo" data-cursor="Brand">Sony</span><span class="brand-sep"
+                aria-hidden="true">✦</span></span>
+            <span class="brand-item"><span class="channel-logo" data-cursor="Brand">LG</span><span class="brand-sep"
+                aria-hidden="true">✦</span></span>
+            <span class="brand-item"><span class="channel-logo" data-cursor="Brand">NVIDIA</span><span class="brand-sep"
+                aria-hidden="true">✦</span></span>
+            <span class="brand-item"><span class="channel-logo" data-cursor="Brand">Google</span><span class="brand-sep"
+                aria-hidden="true">✦</span></span>
+            <span class="brand-item"><span class="channel-logo" data-cursor="Brand">Amazon</span><span class="brand-sep"
+                aria-hidden="true">✦</span></span>
+            <span class="brand-item"><span class="channel-logo" data-cursor="Brand">Logitech</span><span
+                class="brand-sep" aria-hidden="true">✦</span></span>
+            <span class="brand-item"><span class="channel-logo" data-cursor="Brand">Netgear</span><span
+                class="brand-sep" aria-hidden="true">✦</span></span>
+          </div>
+        </div>
+
+        <div class="brands__row" data-marquee-row>
+          <div class="channels__marquee" data-marquee-dir="1">
+            <span class="brand-item"><span class="channel-logo" data-cursor="Brand">TP-Link</span><span
+                class="brand-sep" aria-hidden="true">✦</span></span>
+            <span class="brand-item"><span class="channel-logo" data-cursor="Brand">ASUS</span><span class="brand-sep"
+                aria-hidden="true">✦</span></span>
+            <span class="brand-item"><span class="channel-logo" data-cursor="Brand">Roku</span><span class="brand-sep"
+                aria-hidden="true">✦</span></span>
+            <span class="brand-item"><span class="channel-logo" data-cursor="Brand">TCL</span><span class="brand-sep"
+                aria-hidden="true">✦</span></span>
+            <span class="brand-item"><span class="channel-logo" data-cursor="Brand">Microsoft</span><span
+                class="brand-sep" aria-hidden="true">✦</span></span>
+            <span class="brand-item"><span class="channel-logo" data-cursor="Brand">Razer</span><span class="brand-sep"
+                aria-hidden="true">✦</span></span>
+            <span class="brand-item"><span class="channel-logo" data-cursor="Brand">Corsair</span><span
+                class="brand-sep" aria-hidden="true">✦</span></span>
+            <span class="brand-item"><span class="channel-logo" data-cursor="Brand">Panasonic</span><span
+                class="brand-sep" aria-hidden="true">✦</span></span>
+            <span class="brand-item"><span class="channel-logo" data-cursor="Brand">Philips</span><span
+                class="brand-sep" aria-hidden="true">✦</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ════════════ WHY SMARTCABLE – FEATURES (Sticky Stacking Story) ════════════ -->
+    <section class="features section section--paper" id="features">
+      <div class="container">
+        <div class="grid-12 features__layout">
+          <!-- Left Sticky Editorial Column -->
+          <div class="features__sticky">
+            <span class="eyebrow features__eyebrow">Why Smart Cable Services</span>
+            <h2 class="features__title" data-reveal-lines>The <em>Smart Way</em> to Shop Tech</h2>
+            <p class="features__subtitle">Cutting-edge products, unbeatable prices, and premium service — all in one
+              place.</p>
+            <div class="features__counter tabular-nums" aria-live="polite">
+              <span class="features__counter-current" id="features-counter-current">01</span>
+              <span class="features__counter-sep"> / </span>
+              <span class="features__counter-total">04</span>
+            </div>
+          </div>
+
+          <!-- Right Stacking Cards Column -->
+          <div class="features__stack" id="features-stack">
+            <article class="feature-card feature-card--volt" id="feature-quality" data-feature-index="0"
+              style="--card-index: 0">
+              <span class="feature-card__bg-num" aria-hidden="true">01</span>
+              <div class="feature-card__icon">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" class="feature-card__icon-svg" aria-hidden="true">
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                  </polygon>
+                </svg>
+              </div>
+              <div class="feature-card__body">
+                <span class="eyebrow feature-card__index">01 / Quality</span>
+                <h3 class="feature-card__title">Premium Quality</h3>
+                <p class="feature-card__desc">Every product hand-picked from the world's top-rated brands. No
+                  compromises on quality.</p>
+              </div>
+            </article>
+
+            <article class="feature-card" id="feature-delivery" data-feature-index="1" style="--card-index: 1">
+              <span class="feature-card__bg-num" aria-hidden="true">02</span>
+              <div class="feature-card__icon">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" class="feature-card__icon-svg" aria-hidden="true">
+                  <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"></path>
+                  <path d="M15 18H9"></path>
+                  <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"></path>
+                  <circle cx="17" cy="18" r="2"></circle>
+                  <circle cx="7" cy="18" r="2"></circle>
+                </svg>
+              </div>
+              <div class="feature-card__body">
+                <span class="eyebrow feature-card__index">02 / Shipping</span>
+                <h3 class="feature-card__title">Fast Delivery</h3>
+                <p class="feature-card__desc">Get your tech delivered to your door within 2–3 business days with free
+                  shipping on orders over $50.</p>
+              </div>
+            </article>
+
+            <article class="feature-card" id="feature-support" data-feature-index="2" style="--card-index: 2">
+              <span class="feature-card__bg-num" aria-hidden="true">03</span>
+              <div class="feature-card__icon">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" class="feature-card__icon-svg" aria-hidden="true">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                  </path>
+                </svg>
+              </div>
+              <div class="feature-card__body">
+                <span class="eyebrow feature-card__index">03 / Care</span>
+                <h3 class="feature-card__title">24/7 Support</h3>
+                <p class="feature-card__desc">Our tech experts are available around the clock to help you choose, set
+                  up, and troubleshoot.</p>
+              </div>
+            </article>
+
+            <article class="feature-card" id="feature-returns" data-feature-index="3" style="--card-index: 3">
+              <span class="feature-card__bg-num" aria-hidden="true">04</span>
+              <div class="feature-card__icon">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" class="feature-card__icon-svg" aria-hidden="true">
+                  <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+                  <path d="M3 3v5h5"></path>
+                </svg>
+              </div>
+              <div class="feature-card__body">
+                <span class="eyebrow feature-card__index">04 / Guarantee</span>
+                <h3 class="feature-card__title">30-Day Returns</h3>
+                <p class="feature-card__desc">Not satisfied? Return any product within 30 days for a full refund — no
+                  questions asked.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ════════════ APP DOWNLOAD STRIP (Full-Bleed Volt Color Block) ════════════ -->
+    <section class="app-strip" id="app">
+      <div class="container">
+        <div class="grid-12 app-strip__inner">
+          <div class="app-strip__content">
+            <span class="eyebrow app-strip__eyebrow">Mobile App</span>
+            <h2 class="app-strip__title" data-reveal-lines>Smart Cable Services in <em>Your Pocket</em></h2>
+            <p class="app-strip__desc">
+              Browse our full product catalog, track orders, manage your account, get real-time
+              support, and stream your favorite channels on the go.
+            </p>
+            <div class="app-strip__buttons">
+              <a href="#" class="btn app-strip__store-btn" id="app-google-play" data-magnetic data-cursor="Get App">
+                <span class="app-strip__store-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M3.609 1.814L13.792 12 3.609 22.186a.996.996 0 0 1-.609-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-1.707l2.108 1.221a1 1 0 0 1 0 1.758l-2.108 1.221-2.537-2.1 2.537-2.1zM5.864 2.658L16.801 8.99l-2.302 2.302-8.635-8.634z" />
+                  </svg>
+                </span>
+                <span class="app-strip__store-text">
+                  <small>Get it on</small>
+                  <span class="btn__label">
+                    <strong class="btn__text">Google Play</strong>
+                    <strong class="btn__text btn__text--clone" aria-hidden="true">Google Play</strong>
+                  </span>
+                </span>
+              </a>
+
+              <a href="#" class="btn app-strip__store-btn" id="app-apple-store" data-magnetic data-cursor="Get App">
+                <span class="app-strip__store-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
+                  </svg>
+                </span>
+                <span class="app-strip__store-text">
+                  <small>Download on the</small>
+                  <span class="btn__label">
+                    <strong class="btn__text">App Store</strong>
+                    <strong class="btn__text btn__text--clone" aria-hidden="true">App Store</strong>
+                  </span>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="app-strip__visual">
+            <span class="app-strip__watermark" id="app-watermark" aria-hidden="true">APP</span>
+            <div class="app-strip__stage" id="app-stage" data-cursor="3D">
+              <div class="app-strip__enter" id="app-enter">
+                <div class="app-strip__float">
+                  <div class="app-strip__tilt" id="app-tilt">
+                    <img src="images/app-mockup.png" alt="Smart Cable Services Mobile App" width="400" height="400"
+                      loading="lazy" class="app-strip__mockup">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Ink Ticker Strip -->
+      <div class="app-strip__ticker">
+        <div class="app-strip__ticker-track">
+          <span class="app-strip__ticker-item">BROWSE &middot; TRACK ORDERS &middot; MANAGE ACCOUNT &middot; LIVE
+            SUPPORT &middot; STREAM ON THE GO &middot;&nbsp;</span>
+          <span class="app-strip__ticker-item" aria-hidden="true">BROWSE &middot; TRACK ORDERS &middot; MANAGE ACCOUNT
+            &middot; LIVE SUPPORT &middot; STREAM ON THE GO &middot;&nbsp;</span>
+          <span class="app-strip__ticker-item" aria-hidden="true">BROWSE &middot; TRACK ORDERS &middot; MANAGE ACCOUNT
+            &middot; LIVE SUPPORT &middot; STREAM ON THE GO &middot;&nbsp;</span>
+          <span class="app-strip__ticker-item" aria-hidden="true">BROWSE &middot; TRACK ORDERS &middot; MANAGE ACCOUNT
+            &middot; LIVE SUPPORT &middot; STREAM ON THE GO &middot;&nbsp;</span>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ════════════ TESTIMONIALS (Accessible Editorial Carousel) ════════════ -->
+    <section class="testimonials section section--paper" id="testimonials" role="region" aria-roledescription="carousel"
+      aria-label="Customer Testimonials">
+      <div class="container">
+        <div class="testimonials__head">
+          <div>
+            <span class="eyebrow testimonials__eyebrow">Testimonials</span>
+            <h2 class="section__title testimonials__title" data-reveal-lines>What Our <em>Customers</em> Say</h2>
+            <p class="section__subtitle testimonials__subtitle">Join thousands of happy customers across the country.
+            </p>
+          </div>
+
+          <div class="testimonials__controls">
+            <span class="eyebrow testimonials__counter tabular-nums" id="testimonial-counter" aria-live="polite">01 /
+              03</span>
+            <div class="testimonials__nav">
+              <button type="button" class="testimonials__btn" id="testimonial-prev" aria-label="Previous testimonial"
+                data-magnetic data-magnetic-strength="4">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m12 19-7-7 7-7"></path>
+                  <path d="M19 12H5"></path>
+                </svg>
+              </button>
+              <button type="button" class="testimonials__btn" id="testimonial-next" aria-label="Next testimonial"
+                data-magnetic data-magnetic-strength="4">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonials__grid" id="testimonials-track">
+          <article class="testimonial-card is-active" id="testimonial-1" role="group" aria-roledescription="slide"
+            aria-label="1 of 3">
+            <div class="testimonial-card__top">
+              <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <span class="eyebrow testimonial-card__num">01</span>
+            </div>
+            <p class="testimonial-card__text">
+              "Ordered the NVIDIA Shield TV Pro and it arrived in 2 days. Setup was a breeze and the picture quality on
+              my 4K TV is absolutely stunning. Smart Cable Services is the real deal!"
+            </p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">R</div>
+              <div>
+                <div class="testimonial-card__name">Robert Smith</div>
+                <div class="testimonial-card__location">New York, NY</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card" id="testimonial-2" role="group" aria-roledescription="slide"
+            aria-label="2 of 3">
+            <div class="testimonial-card__top">
+              <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <span class="eyebrow testimonial-card__num">02</span>
+            </div>
+            <p class="testimonial-card__text">
+              "Got the Logitech MX Master 3S and the Google Nest WiFi Pro together. Both work flawlessly. The customer
+              support team helped me set up the mesh network over live chat. Incredible service!"
+            </p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">P</div>
+              <div>
+                <div class="testimonial-card__name">Patricia Jones</div>
+                <div class="testimonial-card__location">Los Angeles, CA</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card" id="testimonial-3" role="group" aria-roledescription="slide"
+            aria-label="3 of 3">
+            <div class="testimonial-card__top">
+              <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <span class="eyebrow testimonial-card__num">03</span>
+            </div>
+            <p class="testimonial-card__text">
+              "Picked up the Samsung 65" CU7000 and a Roku Ultra 4K. The bundle deal was fantastic and delivery was
+              super fast. My home theater setup has never looked this good!"
+            </p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">A</div>
+              <div>
+                <div class="testimonial-card__name">Andrew Miller</div>
+                <div class="testimonial-card__location">Chicago, IL</div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="testimonials__dots" role="tablist" aria-label="Select testimonial slide">
+          <button type="button" class="testimonials__dot is-active" data-slide="0" role="tab" aria-selected="true"
+            aria-label="Testimonial 1"></button>
+          <button type="button" class="testimonials__dot" data-slide="1" role="tab" aria-selected="false"
+            aria-label="Testimonial 2"></button>
+          <button type="button" class="testimonials__dot" data-slide="2" role="tab" aria-selected="false"
+            aria-label="Testimonial 3"></button>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ════════════ CONTACT SECTION (Gallery Split Layout) ════════════ -->
+    <section class="contact-section section section--paper" id="contact">
+      <div class="container">
+        <div class="grid-12 contact-grid">
+
+          <!-- Left Ink Panel: Heading + Full-Width Hover Contact Rows -->
+          <div class="contact-panel">
+            <div class="contact-panel__header">
+              <span class="eyebrow contact-panel__eyebrow">Contact Us</span>
+              <h2 class="contact-panel__title" data-reveal-lines>Get in <em>Touch</em></h2>
+              <p class="contact-panel__subtitle">Questions about a product? Need help with an order? Our team is here
+                24/7.</p>
+            </div>
+
+            <div class="contact-rows">
+              <div class="contact-row" id="office-phone" data-cursor="Call">
+                <a href="tel:+19156665029" class="contact-row__link">
+                  <div class="contact-row__meta">
+                    <span class="eyebrow contact-row__label">Phone</span>
+                    <span class="contact-row__sub">Available 24/7, 365 days</span>
+                  </div>
+                  <span class="contact-row__value tabular-nums">+1 (915) 666-5029</span>
+                  <span class="contact-row__arrow" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M7 17 17 7"></path>
+                      <path d="M7 7h10v10"></path>
+                    </svg>
+                  </span>
+                </a>
+                <button type="button" class="contact-row__copy" data-copy="+1 (915) 666-5029"
+                  aria-label="Copy phone number" title="Copy phone number" data-cursor="Copy">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                    <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                  </svg>
+                </button>
+              </div>
+
+              <div class="contact-row" id="office-email" data-cursor="Email">
+                <a href="mailto:smart.cablesllc@gmail.com" class="contact-row__link">
+                  <div class="contact-row__meta">
+                    <span class="eyebrow contact-row__label">Email Support</span>
+                    <span class="contact-row__sub">Response within 2 hours</span>
+                  </div>
+                  <span class="contact-row__value">smart.cablesllc@gmail.com</span>
+                  <span class="contact-row__arrow" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M7 17 17 7"></path>
+                      <path d="M7 7h10v10"></path>
+                    </svg>
+                  </span>
+                </a>
+                <button type="button" class="contact-row__copy" data-copy="smart.cablesllc@gmail.com"
+                  aria-label="Copy email address" title="Copy email address" data-cursor="Copy">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                    <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                  </svg>
+                </button>
+              </div>
+
+              <div class="contact-row" id="office-chat" data-cursor="Chat">
+                <a href="#app" class="contact-row__link">
+                  <div class="contact-row__meta">
+                    <span class="eyebrow contact-row__label">Live Chat</span>
+                    <span class="contact-row__sub">Chat with our agents via the Smart Cable Services App or
+                      Website</span>
+                  </div>
+                  <span class="contact-row__value">Smart Cable Services App</span>
+                  <span class="contact-row__arrow" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M7 17 17 7"></path>
+                      <path d="M7 7h10v10"></path>
+                    </svg>
+                  </span>
+                </a>
+              </div>
+
+              <div class="contact-row" id="office-hq" data-cursor="Visit">
+                <div class="contact-row__link">
+                  <div class="contact-row__meta">
+                    <span class="eyebrow contact-row__label">Our Office</span>
+                    <span class="contact-row__sub">Smart Cable Services LLC &middot; Brooklyn, NY 11230</span>
+                  </div>
+                  <span class="contact-row__value">257 Newkirk Avenue</span>
+                  <span class="contact-row__arrow" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M7 17 17 7"></path>
+                      <path d="M7 7h10v10"></path>
+                    </svg>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Paper Form (Web3Forms) — IDs, Names & Hidden Config Preserved -->
+          <form class="contact-form" id="support-form" action="https://api.web3forms.com/submit" method="POST"
+            novalidate>
+            <!-- Web3Forms Access Key (replace with your actual key) -->
+            <input type="hidden" name="access_key" value="9d32f0ab-614f-45fc-baa7-3a0603058a8d">
+
+            <!-- Redirect after submission -->
+            <input type="hidden" name="redirect"
+              value="https://Smart Cable Services.it.com/support.html?submitted=true">
+
+            <!-- Honeypot (anti-spam) -->
+            <input type="checkbox" name="botcheck" class="u-hidden">
+
+            <div class="contact-form__header">
+              <h3 class="contact-form__title">Send Us a Message</h3>
+              <p class="contact-form__subtitle">All fields marked with * are required.</p>
+            </div>
+
+            <!-- Dismissible Selected Product Chip (shown on Buy Now) -->
+            <div class="selected-product-chip u-hidden" id="selected-product-chip" role="status" aria-live="polite">
+              <img class="selected-product-chip__thumb" id="selected-product-thumb" src="" alt="" width="48"
+                height="48">
+              <div class="selected-product-chip__info">
+                <span class="eyebrow selected-product-chip__label">Selected product</span>
+                <div class="selected-product-chip__title">
+                  <strong id="selected-product-name"></strong>
+                  <span class="tabular-nums" id="selected-product-price"></span>
+                </div>
+              </div>
+              <button type="button" class="selected-product-chip__dismiss" id="selected-product-dismiss"
+                aria-label="Dismiss selected product">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 6 6 18"></path>
+                  <path d="m6 6 12 12"></path>
+                </svg>
+              </button>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group form-group--floating">
+                <input type="text" class="form-input" id="contact-name" name="name" placeholder=" " required
+                  autocomplete="name">
+                <label for="contact-name">Full Name <span class="required">*</span></label>
+                <span class="form-line" aria-hidden="true"></span>
+                <span class="form-error" role="alert"></span>
+              </div>
+              <div class="form-group form-group--floating">
+                <input type="email" class="form-input" id="contact-email" name="email" placeholder=" " required
+                  autocomplete="email">
+                <label for="contact-email">Email Address <span class="required">*</span></label>
+                <span class="form-line" aria-hidden="true"></span>
+                <span class="form-error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group form-group--floating">
+                <input type="tel" class="form-input" id="contact-phone" name="phone" placeholder=" " autocomplete="tel">
+                <label for="contact-phone">Phone Number</label>
+                <span class="form-line" aria-hidden="true"></span>
+                <span class="form-error" role="alert"></span>
+              </div>
+              <div class="form-group form-group--floating">
+                <input type="text" class="form-input" id="contact-subject" name="subject" placeholder=" " required>
+                <label for="contact-subject">Subject <span class="required">*</span></label>
+                <span class="form-line" aria-hidden="true"></span>
+                <span class="form-error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-group form-group--floating form-group--textarea">
+              <textarea class="form-input" id="contact-message" name="message" placeholder=" " required></textarea>
+              <label for="contact-message">Your Message <span class="required">*</span></label>
+              <span class="form-line" aria-hidden="true"></span>
+              <span class="form-error" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--lg contact-form__submit" id="contact-submit"
+              data-magnetic data-cursor="Send">
+              <svg class="btn__icon-send" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m22 2-7 20-4-9-9-4Z"></path>
+                <path d="M22 2 11 13"></path>
+              </svg>
+              <svg class="btn__spinner" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12a9 9 0 1 1-6.219-8.56"></path>
+              </svg>
+              <svg class="btn__check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 6 9 17l-5-5"></path>
+              </svg>
+              <span class="btn__label">
+                <span class="btn__text">Send Message</span>
+                <span class="btn__text btn__text--clone" aria-hidden="true">Send Message</span>
+              </span>
+            </button>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ════════════ FOOTER PLACEHOLDER ════════════ -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Component Loader -->
+  <script src="js/components.js"></script>
+  <script src="js/main.js" defer></script>
+
+  <!-- Pinned Motion Libraries (Lenis + GSAP 3.13) -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.1/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js" defer></script>
+  <script type="module">
+    import { init } from './js/motion.js';
+    init();
+  </script>
+
+  <!-- ── Submission Success Check ── -->
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      if (params.get('submitted') === 'true') {
+        var toast = document.createElement('div');
+        toast.className = 'success-toast';
+        toast.setAttribute('role', 'alert');
+        toast.innerHTML =
+          '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>' +
+          '<span>Thank you! Your message has been sent. We\u2019ll get back to you within 24 hours.</span>' +
+          '<button class="success-toast__close" aria-label="Close">&times;</button>';
+        document.body.appendChild(toast);
+        toast.querySelector('.success-toast__close').addEventListener('click', function () {
+          toast.remove();
+          var cleanUrl = window.location.pathname;
+          window.history.replaceState({}, document.title, cleanUrl);
+        });
+        setTimeout(function () {
+          if (toast.parentNode) {
+            toast.style.animation = 'fadeIn 0.3s ease reverse forwards';
+            setTimeout(function () { toast.remove(); }, 300);
+          }
+        }, 8000);
+      }
+    })();
+  </script>
+
+</body>
+
+</html>

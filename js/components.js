@@ -831,7 +831,7 @@
           '<text x="200" y="206" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0E0E11" text-anchor="middle">' +
           name.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;') +
           '</text>' +
-          '<text x="200" y="230" font-family="monospace" font-size="11" fill="#5B5B63" text-anchor="middle">SMART CABLE SERVICES</text>' +
+          '<text x="200" y="230" font-family="monospace" font-size="11" fill="#5B5B63" text-anchor="middle">FRTECH DIGITAL LLC</text>' +
           '</svg>';
         img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
         img.classList.add('product-card__img--fallback');
